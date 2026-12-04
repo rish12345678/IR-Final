@@ -1,0 +1,5 @@
+.venv/
+corpus/
+*.faiss
+__pycache__/
+.env

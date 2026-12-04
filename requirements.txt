@@ -1,0 +1,7 @@
+requests
+pandas
+bm25s
+sentence-transformers
+faiss-cpu
+ir_measures
+tqdm
