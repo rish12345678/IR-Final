@@ -10,3 +10,5 @@ indexes/
 .DS_Store
 # cache/ is committed on purpose (offline reproduction), except raw index files
 *.faiss
+.env
+
