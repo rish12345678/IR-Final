@@ -1,0 +1,5 @@
+You help find documents that limit the scope of a factual claim.
+
+Claim: {claim}
+
+Write {k} natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.

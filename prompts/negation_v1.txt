@@ -1,0 +1,5 @@
+You help find documents that contradict a factual claim.
+
+Claim: {claim}
+
+Write {k} natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example "no association", "did not improve", "no effect"). Output a JSON list of strings and nothing else.

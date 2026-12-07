@@ -1,5 +1,12 @@
-.venv/
-corpus/
-*.faiss
 __pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
 .env
+data/corpus/raw/*
+!data/corpus/raw/.gitkeep
+indexes/
+.DS_Store
+# cache/ is committed on purpose (offline reproduction), except raw index files
+*.faiss

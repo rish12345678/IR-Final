@@ -1,0 +1,12 @@
+bm25:
+  k1: 0.9
+  b: 0.4
+  fields: [title, text]
+dense:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  index: faiss_flat
+depth: 100          # run file depth
+rerank_depth: 30    # stance reranker touches top N only
+rrf_k: 60
+retrievers: [bm25, dense, hybrid]
+primary_retriever: bm25

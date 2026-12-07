@@ -1,0 +1,13 @@
+# Pinned identifiers only, no "latest" aliases (hard rule 6).
+model: claude-sonnet-5-5
+temperature: 0.0
+max_tokens: 1024
+queries_per_style: 3
+prompt_versions:
+  negation: v1
+  boundary: v1
+  alt_explanation: v1
+  failed_replication: v1
+  stance: v1
+  summarizer: v1
+cache_dir: cache

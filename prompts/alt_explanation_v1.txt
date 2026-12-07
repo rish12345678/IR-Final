@@ -1,0 +1,5 @@
+You help find documents that challenge the causal story of a factual claim.
+
+Claim: {claim}
+
+Write {k} natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.

@@ -1,0 +1,5 @@
+You help find documents reporting that a factual claim failed to replicate.
+
+Claim: {claim}
+
+Write {k} natural search queries using replication vocabulary (for example "failed to replicate", "meta-analysis", "no statistically significant", "null effect", "publication bias"). Output a JSON list of strings and nothing else.
