@@ -1,0 +1,6 @@
+Write a research summary of at most 150 words that answers whether the following claim is accurate, using ONLY the numbered documents below. Do not add outside knowledge. Mention limitations or disagreement if the documents contain any.
+
+Claim: {claim}
+
+Documents:
+{documents}
