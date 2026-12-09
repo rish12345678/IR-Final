@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Counter-Evidence Retrieval (CS 4220)"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+  "numpy==1.26.4",
   "pandas==2.2.2",
   "pyyaml==6.0.1",
   "scikit-learn==1.5.1",
@@ -16,7 +17,7 @@ dependencies = [
   "sentence-transformers==3.0.1",
   "faiss-cpu==1.8.0",
   "ir_measures==0.3.3",
-  "anthropic==0.34.0",
+  "google-genai==1.20.0",
   "datasketch==1.6.5",
   "requests==2.32.3",
 ]

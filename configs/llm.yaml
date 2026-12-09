@@ -1,5 +1,5 @@
 # Pinned identifiers only, no "latest" aliases (hard rule 6).
-model: claude-sonnet-5-5
+model: gemini-2.5-flash
 temperature: 0.0
 max_tokens: 1024
 queries_per_style: 3
