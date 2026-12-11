@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from typing import Callable
 
 from cer import config
@@ -49,9 +50,11 @@ def score_doc(claim: str, document: str) -> dict:
 
 
 def rerank(claim: str, ranking: list[str], doc_text: Callable[[str], str],
-           scorer: Callable[[str, str], dict] = score_doc, depth: int = 30) -> list[str]:
+           scorer: Callable[[str, str], dict] = score_doc, depth: int = 30,
+           workers: int = 16) -> list[str]:
     head, tail = ranking[:depth], ranking[depth:]
-    judged = [(d, scorer(claim, doc_text(d))) for d in head]
+    with ThreadPoolExecutor(workers) as ex:
+        judged = list(zip(head, ex.map(lambda d: scorer(claim, doc_text(d)), head)))
     order = sorted(range(len(judged)),
                    key=lambda i: (TIER[judged[i][1]["stance"]], -judged[i][1]["score"], i))
     return [judged[i][0] for i in order] + tail

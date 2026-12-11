@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import time
 from pathlib import Path
 
 from cer import config  # noqa: F401  (loads .env)
@@ -35,11 +36,28 @@ def complete(text: str, *, model: str, prompt_version: str, temperature: float =
     from google import genai  # lazy: not needed for offline runs
     from google.genai import types
 
-    resp = genai.Client(api_key=os.environ["GEMINI_API_KEY"]).models.generate_content(
-        model=model, contents=text,
-        config=types.GenerateContentConfig(temperature=temperature, max_output_tokens=max_tokens),
-    )
-    output = resp.text
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    output, last_err = None, None
+    for attempt in range(6):  # retry rate limits / transient errors / empty output; never cache failures
+        try:
+            resp = client.models.generate_content(
+                model=model, contents=text,
+                config=types.GenerateContentConfig(temperature=temperature, max_output_tokens=max_tokens),
+            )
+            finish = str(getattr(resp.candidates[0], "finish_reason", "")) if resp.candidates else ""
+            if "MAX_TOKENS" in finish:  # truncated output must never be cached
+                raise RuntimeError("output truncated (MAX_TOKENS): raise max_tokens in configs/llm.yaml")
+            if resp.text:
+                output = resp.text
+                break
+            last_err = RuntimeError("empty response (raise max_tokens in configs/llm.yaml?)")
+        except Exception as e:  # noqa: BLE001  (SDK raises several error types)
+            last_err = e
+            if "truncated" in str(e):
+                break
+        time.sleep(min(30, 2 ** attempt))
+    if output is None:
+        raise RuntimeError(f"LLM call failed after retries: {type(last_err).__name__}: {str(last_err)[:200]}")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({"model": model, "temperature": temperature,
                                 "prompt_version": prompt_version,
