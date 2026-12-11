@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Problematic social media use is a stronger predictor of adolescent depression than total time spent on social media.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"does adolescent depression cause problematic social media use longitudinal bidirectional\",\n  \"preexisting mental health neuroticism confounding problematic social media use adolescent depression\",\n  \"symptom overlap between problematic social media use scales and depression\"\n]"
+}

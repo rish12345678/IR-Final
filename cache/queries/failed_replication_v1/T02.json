@@ -1,0 +1,10 @@
+{
+  "claim_id": "T02",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "AI code generation assistants \"no statistically significant\" reduction in software defect rates or pull request merge times",
+    "meta-analysis AI coding assistants software defects pull request cycle time \"publication bias\"",
+    "\"failed to replicate\" \"null effect\" AI code assistants reduce bugs accelerate pull request merge"
+  ]
+}

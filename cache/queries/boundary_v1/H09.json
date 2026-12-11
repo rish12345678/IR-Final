@@ -1,0 +1,10 @@
+{
+  "claim_id": "H09",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do ultra-processed foods cause weight gain when energy density is matched",
+    "types of ultra-processed foods not linked to weight gain or obesity",
+    "ultra-processed food diet no weight gain in physically active adults"
+  ]
+}

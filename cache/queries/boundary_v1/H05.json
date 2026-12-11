@@ -1,0 +1,10 @@
+{
+  "claim_id": "H05",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "creatine supplementation memory no difference between vegetarians and omnivores",
+    "creatine memory older adults vegetarians vs meat eaters no effect",
+    "short term high dose creatine memory omnivores equal to vegetarians"
+  ]
+}

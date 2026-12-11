@@ -1,0 +1,10 @@
+{
+  "claim_id": "E06",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing no effect on long term traffic congestion",
+    "congestion charge did not improve traffic inside charging zone",
+    "no association between congestion pricing and lasting traffic reduction"
+  ]
+}

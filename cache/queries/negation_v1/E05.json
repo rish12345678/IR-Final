@@ -1,0 +1,10 @@
+{
+  "claim_id": "E05",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "four-day work week no effect on employee burnout",
+    "four-day work week did not reduce burnout",
+    "no association between four-day workweek and lower burnout"
+  ]
+}

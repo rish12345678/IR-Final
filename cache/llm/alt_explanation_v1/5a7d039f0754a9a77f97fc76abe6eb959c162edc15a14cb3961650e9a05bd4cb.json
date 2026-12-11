@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Intermittent fasting produces significantly greater weight loss than continuous calorie restriction over 12-month interventions.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"intermittent fasting vs continuous calorie restriction weight loss when total calories are matched\",\n  \"dropout rates and adherence bias in 12 month intermittent fasting trials\",\n  \"confounding effects of physical activity and diet quality in intermittent fasting weight loss studies\"\n]"
+}

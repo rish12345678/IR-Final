@@ -1,0 +1,10 @@
+{
+  "claim_id": "E07",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing did not improve air quality in charging zone",
+    "no effect of congestion pricing on air quality",
+    "no association between congestion pricing and lower air pollution"
+  ]
+}

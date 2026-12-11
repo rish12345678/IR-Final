@@ -1,0 +1,10 @@
+{
+  "claim_id": "H10",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed food mortality risk no association after adjusting for diet quality",
+    "ultra-processed food subgroups dairy bread cereals no increased risk of death",
+    "high ultra-processed food intake no association mortality older adults"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E08",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing no economic benefit to businesses inside charging zone",
+    "congestion charge did not improve retail sales or business revenue",
+    "no association between congestion pricing and local business growth"
+  ]
+}

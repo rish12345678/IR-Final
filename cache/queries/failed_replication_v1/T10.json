@@ -1,0 +1,10 @@
+{
+  "claim_id": "T10",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "banning smartphones in schools academic performance no statistically significant effect",
+    "school smartphone ban student achievement meta-analysis publication bias",
+    "mobile phone bans in schools grades failed to replicate null effect"
+  ]
+}

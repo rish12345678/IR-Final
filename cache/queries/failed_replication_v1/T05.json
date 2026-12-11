@@ -1,0 +1,10 @@
+{
+  "claim_id": "T05",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "problematic social media use screen time adolescent depression failed to replicate",
+    "meta-analysis problematic social media use total time adolescent depression publication bias",
+    "problematic social media use versus time spent adolescent depression null effect no statistically significant"
+  ]
+}

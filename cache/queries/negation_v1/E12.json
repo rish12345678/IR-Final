@@ -1,0 +1,10 @@
+{
+  "claim_id": "E12",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control no effect on rental housing supply",
+    "rent control did not reduce housing construction",
+    "no association between rent control and lower rental supply"
+  ]
+}

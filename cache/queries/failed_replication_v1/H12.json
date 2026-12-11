@@ -1,0 +1,10 @@
+{
+  "claim_id": "H12",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "low-dose aspirin older adults major bleeding cardiovascular events failed to replicate",
+    "meta-analysis daily aspirin healthy older adults no statistically significant bleeding harm",
+    "aspirin primary prevention elderly bleeding risk cardiovascular benefit null effect"
+  ]
+}

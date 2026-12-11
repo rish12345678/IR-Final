@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Spending more than three hours a day on social media increases teenagers' risk of depression and anxiety.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"longitudinal studies showing heavy social media use does not cause teen depression\",\n  \"active social media use teenagers no increased risk depression anxiety\",\n  \"social media positive mental health effects marginalized teens heavy use\"\n]"
+}

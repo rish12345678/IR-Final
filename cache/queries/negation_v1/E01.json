@@ -1,0 +1,10 @@
+{
+  "claim_id": "E01",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "local minimum wage increases no effect on retail and food service employment",
+    "city minimum wage hikes did not reduce low-skilled restaurant jobs",
+    "no association between municipal minimum wage increases and retail job losses"
+  ]
+}

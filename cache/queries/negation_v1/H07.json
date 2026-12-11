@@ -1,0 +1,10 @@
+{
+  "claim_id": "H07",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-strain probiotics did not improve depressive symptoms more than single-strain",
+    "no significant difference between multi-strain and single-strain probiotics for depression",
+    "multi-strain probiotics had no additional effect on depression compared to single-strain"
+  ]
+}

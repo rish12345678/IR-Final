@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Rent control reduces the supply of rental housing.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do cities pass rent control because of existing housing shortages\",\n  \"zoning restrictions vs rent control effect on housing supply\",\n  \"alternative reasons for reduced rental supply in rent controlled cities\"\n]"
+}

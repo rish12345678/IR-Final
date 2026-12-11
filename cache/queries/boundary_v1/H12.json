@@ -1,0 +1,10 @@
+{
+  "claim_id": "H12",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "low-dose aspirin older adults high coronary artery calcium score net benefit",
+    "daily aspirin healthy older adults elevated lipoprotein(a) cardiovascular events bleeding",
+    "alternate day low-dose aspirin older adults bleeding risk cardiovascular prevention"
+  ]
+}

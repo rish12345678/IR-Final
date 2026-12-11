@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Ocean acidification reduces the calcification rate of reef-building corals.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ocean warming confounding ocean acidification effects on coral calcification\",\n  \"local stressors nutrient runoff and turbidity reducing coral calcification rates\",\n  \"coral reef metabolism driving local seawater pH changes rather than acidification\"\n]"
+}

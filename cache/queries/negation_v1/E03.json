@@ -1,0 +1,10 @@
+{
+  "claim_id": "E03",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "electric vehicle purchase tax credits did not reduce net carbon emissions",
+    "EV consumer tax subsidies not cost effective for reducing emissions",
+    "electric vehicle tax credits no effect on vehicular carbon emissions"
+  ]
+}

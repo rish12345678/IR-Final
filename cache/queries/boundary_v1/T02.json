@@ -1,0 +1,10 @@
+{
+  "claim_id": "T02",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "AI coding tools slow down experienced developers pull request merge times",
+    "AI code generation assistants increase defect rates and code churn over time",
+    "AI coding assistants code review bottlenecks in large legacy enterprise codebases"
+  ]
+}

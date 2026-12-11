@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Rent control lowers rents for tenants living in regulated units.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"rent control no effect on rents in regulated units\",\n  \"rent control did not lower rents for tenants in controlled apartments\",\n  \"no association between rent control and reduced rents in regulated housing\"\n]"
+}

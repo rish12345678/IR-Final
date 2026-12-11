@@ -1,0 +1,10 @@
+{
+  "claim_id": "S06",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops soil carbon and yield confounded by tillage and fertilizer management",
+    "selection bias in cover crop studies healthier soils or better managed farms",
+    "cover crops reduce cash crop yield water competition soil carbon redistribution"
+  ]
+}

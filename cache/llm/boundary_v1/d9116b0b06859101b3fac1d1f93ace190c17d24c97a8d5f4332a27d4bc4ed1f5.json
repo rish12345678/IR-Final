@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Planting cover crops increases soil organic carbon stocks in cropland.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cover crops fail to increase soil organic carbon arid semi-arid\",\n  \"no effect of cover crops on soil organic carbon conventional tillage short-term\",\n  \"cover crops soil organic carbon priming effect neutral or negative\"\n]"
+}

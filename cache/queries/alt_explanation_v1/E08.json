@@ -1,0 +1,10 @@
+{
+  "claim_id": "E08",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "pre-existing economic growth trends in central business districts adopting congestion pricing",
+    "concurrent public transit upgrades and pedestrianization explaining downtown retail growth during congestion pricing",
+    "effect of tourism booms and gentrification on business revenue inside congestion pricing zones"
+  ]
+}

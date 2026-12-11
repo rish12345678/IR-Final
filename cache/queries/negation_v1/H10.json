@@ -1,0 +1,10 @@
+{
+  "claim_id": "H10",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no association between ultra-processed foods and mortality",
+    "ultra-processed food consumption does not increase risk of early death",
+    "no significant link between ultra-processed foods and premature death"
+  ]
+}

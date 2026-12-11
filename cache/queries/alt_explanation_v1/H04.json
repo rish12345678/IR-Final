@@ -1,0 +1,10 @@
+{
+  "claim_id": "H04",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "does exercise or resistance training explain memory improvements in older adults taking creatine",
+    "healthy user bias and baseline cognitive function predicting daily supplement adherence in seniors",
+    "placebo effect and cognitive test practice effects in creatine memory trials"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S06",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops soil carbon crop yield meta-analysis no statistically significant",
+    "cover crops soil organic carbon crop yields null effect failed to replicate",
+    "cover crops carbon storage crop yield publication bias meta-analysis"
+  ]
+}

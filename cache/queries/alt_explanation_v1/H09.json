@@ -1,0 +1,10 @@
+{
+  "claim_id": "H09",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "confounding factors ultra processed foods weight gain socioeconomic status lifestyle",
+    "ultra processed foods calorie intake explained by energy density eating rate",
+    "reverse causation obesity appetite driving ultra processed food consumption"
+  ]
+}

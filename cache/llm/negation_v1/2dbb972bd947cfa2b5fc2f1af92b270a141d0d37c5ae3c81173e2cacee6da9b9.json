@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Expanding large language model context windows beyond 128k tokens eliminates the need for external retrieval-augmented generation (RAG) pipelines.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"long context window LLMs did not eliminate the need for RAG\",\n  \"expanding context window beyond 128k did not improve accuracy over RAG\",\n  \"larger context windows showed no advantage over retrieval augmented generation\"\n]"
+}

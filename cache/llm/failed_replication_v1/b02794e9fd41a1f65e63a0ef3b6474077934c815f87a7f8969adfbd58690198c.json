@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Intermittent fasting produces significantly greater weight loss than continuous calorie restriction over 12-month interventions.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"intermittent fasting vs continuous calorie restriction 12 month weight loss no statistically significant difference\",\n  \"intermittent fasting greater weight loss failed to replicate meta-analysis\",\n  \"intermittent fasting calorie restriction long-term weight loss null effect publication bias\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "H06",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "probiotics major depressive disorder placebo effect publication bias",
+    "probiotic depression trials confounding diet antidepressant medication",
+    "gut microbiome depression reverse causation lifestyle changes"
+  ]
+}

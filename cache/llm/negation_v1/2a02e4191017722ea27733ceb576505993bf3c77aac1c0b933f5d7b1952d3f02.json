@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Switching employees to a four-day work week reduces burnout.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"four-day work week no effect on employee burnout\",\n  \"four-day work week did not reduce burnout\",\n  \"no association between four-day workweek and lower burnout\"\n]"
+}

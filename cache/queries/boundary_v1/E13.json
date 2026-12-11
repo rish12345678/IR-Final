@@ -1,0 +1,10 @@
+{
+  "claim_id": "E13",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control does not raise rents in uncontrolled sector",
+    "effect of mild rent stabilization caps on unregulated housing rents",
+    "short term vs long term effect of rent control on uncontrolled market rents"
+  ]
+}

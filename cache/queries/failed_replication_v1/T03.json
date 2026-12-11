@@ -1,0 +1,10 @@
+{
+  "claim_id": "T03",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "social media teenagers depression anxiety \"failed to replicate\"",
+    "adolescent social media three hours depression \"no statistically significant\"",
+    "teen social media mental health \"meta-analysis\" \"null effect\" \"publication bias\""
+  ]
+}

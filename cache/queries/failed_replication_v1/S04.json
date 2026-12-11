@@ -1,0 +1,10 @@
+{
+  "claim_id": "S04",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops soil organic carbon stocks meta-analysis no statistically significant increase",
+    "planting cover crops cropland soil organic carbon null effect failed to replicate",
+    "cover crops soil organic carbon stocks meta-analysis publication bias"
+  ]
+}

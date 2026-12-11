@@ -1,0 +1,10 @@
+{
+  "claim_id": "E10",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cash transfer programs local economy multiplier effect failed to replicate",
+    "meta-analysis cash transfers spillover effects non-recipients null effect",
+    "cash transfers consumer spending local stimulus publication bias no statistically significant"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "H13",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "daily low-dose aspirin did not reduce colorectal cancer risk",
+    "no association between daily low-dose aspirin and colorectal cancer mortality",
+    "low-dose aspirin had no effect on preventing colorectal cancer"
+  ]
+}

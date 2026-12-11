@@ -1,0 +1,10 @@
+{
+  "claim_id": "T03",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do depressed and anxious teenagers use social media more as a coping mechanism",
+    "is the link between teen social media use and depression explained by sleep deprivation or offline loneliness",
+    "confounding factors and preexisting mental health conditions in teen social media depression studies"
+  ]
+}

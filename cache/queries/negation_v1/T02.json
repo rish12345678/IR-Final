@@ -1,0 +1,10 @@
+{
+  "claim_id": "T02",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "AI code generation assistants no effect on software defect rates",
+    "AI coding assistants did not improve pull request merge times",
+    "no association between adopting AI code assistants and fewer bugs or faster merges"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "T12",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do schools with smartphone bans also have stricter parental screen time rules",
+    "selection bias in schools that adopt phone bans preexisting student phone use",
+    "do students underreport daily phone use on surveys when schools ban phones"
+  ]
+}

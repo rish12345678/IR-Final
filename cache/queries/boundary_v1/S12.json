@@ -1,0 +1,10 @@
+{
+  "claim_id": "S12",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "coral species resilient to ocean acidification maintaining calcification rates on natural reefs",
+    "no measurable decline in coral growth from ocean acidification in field studies",
+    "coral calcification unchanged or increased at natural volcanic CO2 seeps"
+  ]
+}

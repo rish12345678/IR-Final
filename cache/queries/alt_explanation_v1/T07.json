@@ -1,0 +1,10 @@
+{
+  "claim_id": "T07",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do organizations with MFA have fewer data breaches due to overall security maturity",
+    "selection bias and confounding variables in studies linking MFA to reduced data breaches",
+    "alternative security controls like patching and endpoint detection explaining lower breach rates with MFA"
+  ]
+}

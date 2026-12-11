@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Diets high in ultra-processed foods cause people to eat more calories and gain weight.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"confounding factors ultra processed foods weight gain socioeconomic status lifestyle\",\n  \"ultra processed foods calorie intake explained by energy density eating rate\",\n  \"reverse causation obesity appetite driving ultra processed food consumption\"\n]"
+}

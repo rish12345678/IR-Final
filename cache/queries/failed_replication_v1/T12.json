@@ -1,0 +1,10 @@
+{
+  "claim_id": "T12",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "school smartphone bans \"no statistically significant\" effect on daily phone and social media use",
+    "meta-analysis school phone bans daily phone use social media \"null effect\"",
+    "school cellphone bans overall daily phone use \"failed to replicate\" OR \"publication bias\""
+  ]
+}

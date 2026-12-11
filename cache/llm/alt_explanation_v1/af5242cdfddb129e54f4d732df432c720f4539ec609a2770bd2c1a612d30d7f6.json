@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Enabling multi-factor authentication blocks nearly all account takeover attempts.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do MFA effectiveness studies control for security conscious user behavior\",\n  \"account takeover drop after MFA caused by conditional access or anomaly detection\",\n  \"do attackers fail against MFA or just shift to accounts without MFA\"\n]"
+}

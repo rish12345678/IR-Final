@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Moderate daily red wine consumption lowers all-cause mortality risk compared to complete alcohol abstinence.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"moderate red wine consumption all-cause mortality no benefit adults under 40\",\n  \"moderate wine consumption mortality risk no protective effect Mendelian randomization\",\n  \"moderate daily alcohol consumption mortality risk women cancer vs lifetime abstainers\"\n]"
+}

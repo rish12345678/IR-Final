@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Municipal minimum wage increases consistently cause substantial reductions in low-skilled retail and food-service employment.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"city minimum wage increases restaurant employment no significant job losses\",\n  \"modest local minimum wage hike retail employment minimal disemployment effect\",\n  \"urban area minimum wage increase fast food employment stability price pass through\"\n]"
+}

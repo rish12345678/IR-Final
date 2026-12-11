@@ -1,0 +1,10 @@
+{
+  "claim_id": "H11",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods overeating eating rate texture vs hyper-palatability",
+    "socioeconomic status time scarcity confounding ultra-processed food intake and overeating",
+    "reverse causation stress emotional eating driving ultra-processed food consumption"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "T08",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do open-plan offices reduce face-to-face collaboration for software developers",
+    "long-term decline in face-to-face interaction after moving to open-plan office",
+    "how high noise and density in open-plan offices hinder employee collaboration"
+  ]
+}

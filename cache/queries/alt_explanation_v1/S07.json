@@ -1,0 +1,10 @@
+{
+  "claim_id": "S07",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "microplastics arterial plaque heart disease study confounding factors",
+    "damaged inflamed arterial plaque trapping microplastics reverse causation",
+    "critique of microplastics carotid plaque study contamination alternative causes"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "T09",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "confounding factors open plan office productivity job seniority selection bias",
+    "companies adopt open plan offices cost cutting downsizing lower productivity",
+    "office overcrowding management practices vs open plan layout productivity"
+  ]
+}

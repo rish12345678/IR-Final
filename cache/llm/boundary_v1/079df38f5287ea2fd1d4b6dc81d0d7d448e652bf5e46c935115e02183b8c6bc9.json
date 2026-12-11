@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Rent control reduces the supply of rental housing.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"second generation rent control no effect on new housing construction\",\n  \"studies showing rent stabilization does not reduce rental housing supply\",\n  \"rent control impact on housing supply when new construction is exempt\"\n]"
+}

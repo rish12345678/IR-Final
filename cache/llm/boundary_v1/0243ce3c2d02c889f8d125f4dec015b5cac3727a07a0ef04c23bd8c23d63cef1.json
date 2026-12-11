@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Open-plan offices reduce employee productivity compared with enclosed offices.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"open plan offices improve productivity collaborative creative tasks\",\n  \"open plan office productivity benefits junior employees mentoring extroverts\",\n  \"activity based open office no productivity loss compared to private offices\"\n]"
+}

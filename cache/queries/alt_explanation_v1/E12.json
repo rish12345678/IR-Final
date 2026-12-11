@@ -1,0 +1,10 @@
+{
+  "claim_id": "E12",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do cities pass rent control because of existing housing shortages",
+    "zoning restrictions vs rent control effect on housing supply",
+    "alternative reasons for reduced rental supply in rent controlled cities"
+  ]
+}

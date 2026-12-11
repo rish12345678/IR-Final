@@ -1,0 +1,10 @@
+{
+  "claim_id": "H02",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "healthy user bias vitamin D supplementation cardiovascular disease",
+    "outdoor physical activity sun exposure confounding vitamin D heart health",
+    "reverse causation frailty chronic illness low vitamin D cardiovascular events older adults"
+  ]
+}

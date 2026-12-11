@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Congestion pricing measurably improves air quality inside the charging zone.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"London congestion charge no significant improvement in air quality\",\n  \"congestion pricing air quality benefits fade over time exempt vehicles\",\n  \"congestion charge toll too low to reduce air pollution inside zone\"\n]"
+}

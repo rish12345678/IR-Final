@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Microplastics accumulating in human arterial plaque increase the risk of heart attack, stroke, and death.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"microplastics in arterial plaque no association with heart attack or stroke\",\n  \"microplastics in plaque do not increase risk of cardiovascular death\",\n  \"no effect of microplastics in carotid plaque on cardiovascular events\"\n]"
+}

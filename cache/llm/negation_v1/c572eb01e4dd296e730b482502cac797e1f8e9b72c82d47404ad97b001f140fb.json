@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Intermittent fasting produces significantly greater weight loss than continuous calorie restriction over 12-month interventions.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"intermittent fasting vs continuous calorie restriction no significant difference in weight loss 12 months\",\n  \"intermittent fasting not superior to daily calorie restriction for weight loss\",\n  \"intermittent fasting showed no greater weight loss than continuous energy restriction 12 month trial\"\n]"
+}

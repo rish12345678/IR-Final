@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Daily vitamin D supplementation reduces the incidence of major cardiovascular events in healthy older adults.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"healthy user bias vitamin D supplementation cardiovascular disease\",\n  \"outdoor physical activity sun exposure confounding vitamin D heart health\",\n  \"reverse causation frailty chronic illness low vitamin D cardiovascular events older adults\"\n]"
+}

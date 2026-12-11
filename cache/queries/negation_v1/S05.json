@@ -1,0 +1,10 @@
+{
+  "claim_id": "S05",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops did not improve cash crop yields",
+    "no effect of planting cover crops on following cash crop yield",
+    "cover crops no significant increase in subsequent crop yield"
+  ]
+}

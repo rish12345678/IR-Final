@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Problematic social media use is a stronger predictor of adolescent depression than total time spent on social media.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"time spent on social media vs problematic use depression in adolescent boys\",\n  \"longitudinal study social media duration stronger predictor of adolescent depression than problematic use\",\n  \"clinical sample adolescents social media screen time vs addictive use depression\"\n]"
+}

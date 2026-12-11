@@ -1,0 +1,10 @@
+{
+  "claim_id": "S10",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "expansive postures feelings of power confidence failed to replicate",
+    "power posing self-reported power meta-analysis publication bias",
+    "no statistically significant null effect expansive postures power confidence"
+  ]
+}

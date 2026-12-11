@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Moving employees to a four-day work week without a pay cut increases their productivity.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"why the four-day work week fails in healthcare manufacturing and retail\",\n  \"long-term studies four-day work week productivity decline and burnout\",\n  \"four-day work week without pay cut drawbacks for small businesses and hourly workers\"\n]"
+}

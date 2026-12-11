@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: School smartphone bans reduce students' overall daily phone and social media use.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"school smartphone bans no effect on overall daily phone use\",\n  \"school phone bans did not reduce students total social media use\",\n  \"no association between school cellphone bans and daily screen time\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E09",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "local labor market shocks confounding unconditional cash transfer employment studies",
+    "reverse causality unemployment selection bias unconditional cash transfer recipients",
+    "unconditional cash transfers shift from formal wage work to self-employment education or caregiving"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S04",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops soil organic carbon confounded by conservation tillage and manure",
+    "farms adopting cover crops already have higher baseline soil organic matter",
+    "cover crops soil carbon surface redistribution sampling depth rather than net sequestration"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E05",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "compressed four day 40 hour work week increases burnout",
+    "four day work week does not reduce burnout healthcare shift workers",
+    "four day work week work intensification long term burnout study"
+  ]
+}

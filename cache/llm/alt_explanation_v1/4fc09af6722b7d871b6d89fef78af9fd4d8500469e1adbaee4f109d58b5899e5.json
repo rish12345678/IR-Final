@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Rent control raises rents in the uncontrolled part of the housing market.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do rising housing costs lead cities to adopt rent control rather than rent control causing higher rents\",\n  \"restrictive zoning and housing supply shortages explaining high uncontrolled rents instead of rent control\",\n  \"neighborhood gentrification and demand shocks confounding rent control spillover effects on market rate rents\"\n]"
+}

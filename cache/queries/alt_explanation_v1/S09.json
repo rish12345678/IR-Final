@@ -1,0 +1,10 @@
+{
+  "claim_id": "S09",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "power posing hormone changes confounded by experimenter bias or demand characteristics",
+    "do testosterone and cortisol levels cause expansive posture rather than the reverse",
+    "alternative causal factors for cortisol and testosterone changes in power pose studies"
+  ]
+}

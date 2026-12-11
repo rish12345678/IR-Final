@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"fully remote work did not improve software engineer productivity\",\n  \"remote work transition had no effect on long-term innovation in knowledge work\",\n  \"no association between working fully remotely and increased developer output\"\n]"
+}

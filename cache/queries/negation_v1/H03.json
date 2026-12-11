@@ -1,0 +1,10 @@
+{
+  "claim_id": "H03",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "moderate red wine consumption no effect on all-cause mortality compared to abstinence",
+    "no association between moderate daily red wine and lower all-cause mortality risk",
+    "moderate red wine drinking did not reduce all-cause mortality versus complete alcohol abstinence"
+  ]
+}

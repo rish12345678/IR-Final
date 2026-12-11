@@ -1,0 +1,10 @@
+{
+  "claim_id": "T03",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "longitudinal studies showing heavy social media use does not cause teen depression",
+    "active social media use teenagers no increased risk depression anxiety",
+    "social media positive mental health effects marginalized teens heavy use"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E01",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "municipal minimum wage increases retail food service employment null effect",
+    "local minimum wage employment reductions meta-analysis publication bias",
+    "city minimum wage job losses restaurant retail failed to replicate no statistically significant"
+  ]
+}

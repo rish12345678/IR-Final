@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Intermittent fasting produces significantly greater weight loss than continuous calorie restriction over 12-month interventions.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"no significant difference in weight loss intermittent fasting vs continuous calorie restriction 12 month trial\",\n  \"time restricted eating vs daily calorie restriction obese adults one year randomized trial\",\n  \"intermittent fasting vs continuous energy restriction type 2 diabetes 12 months weight loss outcomes\"\n]"
+}

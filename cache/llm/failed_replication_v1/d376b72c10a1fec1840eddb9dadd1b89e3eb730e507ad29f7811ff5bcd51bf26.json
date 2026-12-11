@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Microplastics accumulate in human organs, including the brain, at high and rising concentrations.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"microplastics human brain accumulation failed to replicate\",\n  \"meta-analysis microplastics human organs concentration publication bias\",\n  \"microplastics brain tissue rising concentration no statistically significant null effect\"\n]"
+}

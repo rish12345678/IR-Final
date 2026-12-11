@@ -1,0 +1,10 @@
+{
+  "claim_id": "S12",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ocean warming heat stress vs ocean acidification reduced coral calcification",
+    "local pollution nutrient runoff confounding ocean acidification coral reefs",
+    "reef community metabolism algal overgrowth altering seawater pH coral growth"
+  ]
+}

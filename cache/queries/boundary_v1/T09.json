@@ -1,0 +1,10 @@
+{
+  "claim_id": "T09",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open plan offices improve productivity collaborative creative tasks",
+    "open plan office productivity benefits junior employees mentoring extroverts",
+    "activity based open office no productivity loss compared to private offices"
+  ]
+}

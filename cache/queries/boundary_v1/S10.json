@@ -1,0 +1,10 @@
+{
+  "claim_id": "S10",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "expansive posture cultural differences fails to increase feelings of power",
+    "power posing duration discomfort no effect on self reported confidence",
+    "expansive posture effect on feelings of power in social anxiety or depression"
+  ]
+}

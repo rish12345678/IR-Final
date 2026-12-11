@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Increases in social media use lead to later increases in adolescent depressive symptoms, rather than depression leading to more social media use.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"social media use adolescent depression failed to replicate longitudinal effect\",\n  \"meta-analysis social media adolescent depressive symptoms null effect\",\n  \"social media teen depression publication bias no statistically significant association\"\n]"
+}

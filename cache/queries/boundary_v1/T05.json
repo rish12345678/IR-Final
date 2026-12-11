@@ -1,0 +1,10 @@
+{
+  "claim_id": "T05",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "time spent on social media vs problematic use depression in adolescent boys",
+    "longitudinal study social media duration stronger predictor of adolescent depression than problematic use",
+    "clinical sample adolescents social media screen time vs addictive use depression"
+  ]
+}

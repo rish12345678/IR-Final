@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Ocean acidification has already measurably reduced coral growth on natural reefs.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ocean acidification no effect on coral growth natural reefs\",\n  \"no evidence ocean acidification has reduced coral calcification on natural reefs\",\n  \"coral growth on natural reefs no association with ocean acidification\"\n]"
+}

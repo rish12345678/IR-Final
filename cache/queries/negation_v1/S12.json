@@ -1,0 +1,10 @@
+{
+  "claim_id": "S12",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ocean acidification no effect on coral growth natural reefs",
+    "no evidence ocean acidification has reduced coral calcification on natural reefs",
+    "coral growth on natural reefs no association with ocean acidification"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E02",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "remote work productivity gains explained by selection bias or hiring senior engineers",
+    "high performing software teams adopting remote work reverse causation",
+    "remote work output increase confounded by longer working hours and better tooling"
+  ]
+}

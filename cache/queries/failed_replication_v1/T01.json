@@ -1,0 +1,10 @@
+{
+  "claim_id": "T01",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "long context LLM eliminates RAG \"failed to replicate\"",
+    "long context window vs retrieval-augmented generation \"meta-analysis\" \"publication bias\"",
+    "128k context window replaces RAG \"no statistically significant\" \"null effect\""
+  ]
+}

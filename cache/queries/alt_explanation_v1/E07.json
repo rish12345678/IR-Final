@@ -1,0 +1,10 @@
+{
+  "claim_id": "E07",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "did vehicle fleet modernization or low emission zones cause air quality gains in congestion zones",
+    "confounding factors weather and economic shifts in congestion pricing air quality studies",
+    "cities adopting congestion pricing already had declining traffic and emissions trends"
+  ]
+}

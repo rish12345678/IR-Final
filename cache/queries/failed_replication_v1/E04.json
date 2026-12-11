@@ -1,0 +1,10 @@
+{
+  "claim_id": "E04",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "four-day work week productivity failed to replicate",
+    "four-day work week no statistically significant effect on productivity",
+    "four-day workweek productivity meta-analysis publication bias null effect"
+  ]
+}

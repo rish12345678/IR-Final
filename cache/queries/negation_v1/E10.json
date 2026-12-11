@@ -1,0 +1,10 @@
+{
+  "claim_id": "E10",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cash transfer programs no multiplier effect on local economies",
+    "cash transfers did not stimulate local consumer spending or benefit non-recipients",
+    "no spillover effects of cash transfer programs on non-recipients"
+  ]
+}

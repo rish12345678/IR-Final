@@ -1,0 +1,10 @@
+{
+  "claim_id": "S10",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "expansive postures have no effect on feelings of power and confidence",
+    "power posing did not increase self-reported feelings of power",
+    "no association between expansive postures and self-reported confidence"
+  ]
+}

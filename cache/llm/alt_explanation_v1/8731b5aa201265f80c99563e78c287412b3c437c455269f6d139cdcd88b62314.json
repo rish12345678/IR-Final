@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Expanding large language model context windows beyond 128k tokens eliminates the need for external retrieval-augmented generation (RAG) pipelines.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"needle in a haystack benchmark limitations vs real world RAG\",\n  \"long context LLM pretraining memorization vs retrieval performance\",\n  \"does RAG improve accuracy of 128k long context LLMs\"\n]"
+}

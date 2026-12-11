@@ -1,0 +1,10 @@
+{
+  "claim_id": "H03",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "moderate red wine consumption all-cause mortality meta-analysis no statistically significant",
+    "moderate daily red wine lowers mortality compared to abstinence failed to replicate",
+    "red wine mortality risk abstinence null effect publication bias"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: High consumption of ultra-processed foods substantially increases the risk of early death.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ultra-processed food mortality risk no association after adjusting for diet quality\",\n  \"ultra-processed food subgroups dairy bread cereals no increased risk of death\",\n  \"high ultra-processed food intake no association mortality older adults\"\n]"
+}

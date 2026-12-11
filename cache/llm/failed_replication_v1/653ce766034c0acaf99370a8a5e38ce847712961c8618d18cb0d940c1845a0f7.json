@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Probiotic supplementation produces a moderate reduction in depressive symptoms in adults with major depressive disorder.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"probiotics major depressive disorder no statistically significant reduction in depressive symptoms\",\n  \"probiotic supplementation depression meta-analysis publication bias null effect\",\n  \"probiotics adults major depressive disorder failed to replicate depressive symptoms\"\n]"
+}

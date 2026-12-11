@@ -1,0 +1,10 @@
+{
+  "claim_id": "H10",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "socioeconomic status confounding ultra-processed foods and mortality studies",
+    "reverse causation in ultra-processed food consumption and early death",
+    "ultra-processed foods mortality risk explained by nutrient profile rather than processing"
+  ]
+}

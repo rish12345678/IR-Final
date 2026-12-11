@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Unconditional cash transfers reduce recipients' employment and earnings.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"unconditional cash transfers increase labor supply and earnings in developing countries\",\n  \"effect of small unconditional cash transfer amounts on employment\",\n  \"long-term impact of unconditional cash transfers on youth employment and earnings\"\n]"
+}

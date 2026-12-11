@@ -1,0 +1,10 @@
+{
+  "claim_id": "S10",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "reverse causation feeling powerful leads to expansive posture",
+    "demand characteristics and expectation effects in power posing studies",
+    "personality traits confounding expansive posture and self-reported confidence"
+  ]
+}

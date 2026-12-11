@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Increases in social media use lead to later increases in adolescent depressive symptoms, rather than depression leading to more social media use.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"does teen depression cause more social media use longitudinal study\",\n  \"confounders explaining link between adolescent social media use and depression\",\n  \"alternative explanations for social media and adolescent depressive symptoms sleep offline stress\"\n]"
+}

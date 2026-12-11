@@ -1,0 +1,10 @@
+{
+  "claim_id": "H06",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "probiotics no significant effect major depressive disorder monotherapy without antidepressants",
+    "probiotic supplementation ineffective treatment resistant depression clinical trial",
+    "probiotics major depressive disorder short duration low dose no improvement"
+  ]
+}

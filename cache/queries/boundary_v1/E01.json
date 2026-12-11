@@ -1,0 +1,10 @@
+{
+  "claim_id": "E01",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "city minimum wage increases restaurant employment no significant job losses",
+    "modest local minimum wage hike retail employment minimal disemployment effect",
+    "urban area minimum wage increase fast food employment stability price pass through"
+  ]
+}

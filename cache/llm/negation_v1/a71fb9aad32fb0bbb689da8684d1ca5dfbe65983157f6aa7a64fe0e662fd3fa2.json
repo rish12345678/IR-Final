@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Diets high in ultra-processed foods cause people to eat more calories and gain weight.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ultra-processed foods no association with weight gain\",\n  \"ultra-processed food diet did not increase calorie intake\",\n  \"no effect of ultra-processed foods on body weight\"\n]"
+}

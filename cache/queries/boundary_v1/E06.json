@@ -1,0 +1,10 @@
+{
+  "claim_id": "E06",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing long term traffic rebound studies",
+    "congestion charge ineffective cities without public transit alternatives",
+    "congestion pricing exemptions ride hailing vehicles increasing traffic inside zone"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"remote work productivity gains explained by selection bias or hiring senior engineers\",\n  \"high performing software teams adopting remote work reverse causation\",\n  \"remote work output increase confounded by longer working hours and better tooling\"\n]"
+}

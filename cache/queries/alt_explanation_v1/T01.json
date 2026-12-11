@@ -1,0 +1,10 @@
+{
+  "claim_id": "T01",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "needle in a haystack benchmark limitations vs real world RAG",
+    "long context LLM pretraining memorization vs retrieval performance",
+    "does RAG improve accuracy of 128k long context LLMs"
+  ]
+}

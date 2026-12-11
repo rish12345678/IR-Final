@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Expanding large language model context windows beyond 128k tokens eliminates the need for external retrieval-augmented generation (RAG) pipelines.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"long context LLM accuracy degradation vs RAG on multi-hop reasoning\",\n  \"inference latency and cost limits of long context windows compared to RAG\",\n  \"when long context LLMs fail to replace RAG for dynamic or massive datasets\"\n]"
+}

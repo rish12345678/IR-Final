@@ -1,0 +1,10 @@
+{
+  "claim_id": "S11",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ocean warming confounding ocean acidification effects on coral calcification",
+    "local stressors nutrient runoff and turbidity reducing coral calcification rates",
+    "coral reef metabolism driving local seawater pH changes rather than acidification"
+  ]
+}

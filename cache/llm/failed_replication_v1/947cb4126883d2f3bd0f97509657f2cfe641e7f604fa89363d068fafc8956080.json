@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Brief growth-mindset interventions reliably produce substantial improvements in overall student grade point averages across general school populations.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"growth mindset interventions grade point average failed to replicate\",\n  \"meta-analysis growth mindset intervention academic achievement null effect\",\n  \"growth mindset intervention student GPA no statistically significant effect publication bias\"\n]"
+}

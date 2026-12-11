@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Planting cover crops increases the yields of the following cash crop.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cover crops reduce following cash crop yield in dryland or arid climates\",\n  \"cereal rye cover crop decreases subsequent corn yield nitrogen immobilization\",\n  \"short term cover cropping cash crop yield penalty or no yield increase\"\n]"
+}

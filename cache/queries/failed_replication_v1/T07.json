@@ -1,0 +1,10 @@
+{
+  "claim_id": "T07",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-factor authentication data breach risk no statistically significant effect",
+    "meta-analysis multi-factor authentication data breaches publication bias",
+    "multi-factor authentication reduces data breaches failed to replicate null effect"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Creatine supplementation improves memory more in vegetarians than in meat-eaters.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do vegetarians actually have lower brain creatine levels than meat eaters\",\n  \"creatine supplementation memory vegetarians vs omnivores failed to replicate\",\n  \"creatine cognition vegetarians confounding factors baseline nutrition B12\"\n]"
+}

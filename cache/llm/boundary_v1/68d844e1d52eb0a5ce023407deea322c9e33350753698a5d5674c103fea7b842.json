@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Multi-strain probiotic formulations consistently reduce depressive symptoms more than single-strain probiotics.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"no difference single-strain vs multi-strain probiotics depressive symptoms meta-analysis\",\n  \"multi-strain probiotics ineffective for depressive symptoms healthy non-clinical adults\",\n  \"single-strain outperforms multi-strain probiotics depression clinical trial dose duration\"\n]"
+}

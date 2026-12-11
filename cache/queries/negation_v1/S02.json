@@ -1,0 +1,10 @@
+{
+  "claim_id": "S02",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "growth mindset interventions no effect on student GPA",
+    "brief growth mindset intervention did not improve overall grade point average",
+    "no association between growth mindset interventions and GPA in general school populations"
+  ]
+}

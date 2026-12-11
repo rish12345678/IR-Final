@@ -1,0 +1,10 @@
+{
+  "claim_id": "S08",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "microplastics do not cross the blood brain barrier in humans",
+    "microplastic levels in human organs not rising over time",
+    "low dose microplastics cleared from human body without organ accumulation"
+  ]
+}

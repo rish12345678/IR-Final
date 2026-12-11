@@ -1,0 +1,10 @@
+{
+  "claim_id": "H01",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no significant difference in weight loss intermittent fasting vs continuous calorie restriction 12 month trial",
+    "time restricted eating vs daily calorie restriction obese adults one year randomized trial",
+    "intermittent fasting vs continuous energy restriction type 2 diabetes 12 months weight loss outcomes"
+  ]
+}

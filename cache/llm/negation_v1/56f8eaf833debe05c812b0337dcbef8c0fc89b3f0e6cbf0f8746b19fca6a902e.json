@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Adopting multi-factor authentication substantially reduces an organization's risk of data breaches.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"multi-factor authentication has no effect on data breach risk\",\n  \"no association between multi-factor authentication adoption and reduced data breaches\",\n  \"implementing multi-factor authentication did not improve data breach prevention\"\n]"
+}

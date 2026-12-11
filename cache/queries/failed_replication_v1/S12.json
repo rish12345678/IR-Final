@@ -1,0 +1,10 @@
+{
+  "claim_id": "S12",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ocean acidification coral growth natural reefs failed to replicate",
+    "meta-analysis ocean acidification coral calcification no statistically significant effect",
+    "ocean acidification coral reefs null effect publication bias"
+  ]
+}

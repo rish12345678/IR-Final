@@ -1,0 +1,10 @@
+{
+  "claim_id": "E09",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "unconditional cash transfers employment earnings no statistically significant effect",
+    "meta-analysis unconditional cash transfers labor supply employment null effect",
+    "unconditional cash transfers reduce employment failed to replicate publication bias"
+  ]
+}

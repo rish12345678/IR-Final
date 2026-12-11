@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Microplastics accumulate in human organs, including the brain, at high and rising concentrations.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"no evidence microplastics accumulate in human organs or brain\",\n  \"microplastics not detected in human brain tissue\",\n  \"no increase in microplastic concentrations in human tissues over time\"\n]"
+}

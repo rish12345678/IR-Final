@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Spending more than three hours a day on social media increases teenagers' risk of depression and anxiety.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"no association between heavy social media use and depression or anxiety in teenagers\",\n  \"spending more than three hours a day on social media no effect on adolescent mental health\",\n  \"social media use does not increase risk of teen depression and anxiety\"\n]"
+}

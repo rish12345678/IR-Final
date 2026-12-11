@@ -1,0 +1,10 @@
+{
+  "claim_id": "H11",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods matched for palatability and energy density calorie intake",
+    "do ultra-processed foods cause overeating in older adults",
+    "long-term habituation to ultra-processed foods energy intake"
+  ]
+}

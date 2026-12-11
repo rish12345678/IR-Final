@@ -1,0 +1,10 @@
+{
+  "claim_id": "E11",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control lowers rents regulated units failed to replicate",
+    "meta-analysis rent control no statistically significant reduction in regulated rents",
+    "rent control lower rents for tenants publication bias null effect"
+  ]
+}

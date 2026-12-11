@@ -1,0 +1,10 @@
+{
+  "claim_id": "E10",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cash transfer programs local inflation harming non-recipients instead of real multiplier growth",
+    "confounding factors in cash transfer local economy studies concurrent aid or recovery",
+    "selection bias in cash transfer pilot locations already growing markets reverse causality"
+  ]
+}

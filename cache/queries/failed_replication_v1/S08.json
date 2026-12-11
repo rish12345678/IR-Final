@@ -1,0 +1,10 @@
+{
+  "claim_id": "S08",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "microplastics human brain accumulation failed to replicate",
+    "meta-analysis microplastics human organs concentration publication bias",
+    "microplastics brain tissue rising concentration no statistically significant null effect"
+  ]
+}

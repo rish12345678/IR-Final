@@ -1,0 +1,10 @@
+{
+  "claim_id": "S07",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "studies finding no association between microplastics in arterial plaque and cardiovascular events",
+    "low concentration microplastics in plaque no increased risk of heart attack or stroke",
+    "microplastics in plaque cardiovascular risk limited to severe carotid artery stenosis"
+  ]
+}

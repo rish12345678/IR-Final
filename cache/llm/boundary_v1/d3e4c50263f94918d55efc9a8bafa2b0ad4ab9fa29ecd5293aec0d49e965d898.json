@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Banning smartphones in schools improves students' mental wellbeing.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"school smartphone ban increased anxiety in certain student groups\",\n  \"partial vs full school phone bans no effect on student mental wellbeing\",\n  \"long term impact of school phone bans no improvement in adolescent mental health\"\n]"
+}

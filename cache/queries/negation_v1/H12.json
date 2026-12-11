@@ -1,0 +1,10 @@
+{
+  "claim_id": "H12",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "low-dose aspirin healthy older adults no association with major bleeding",
+    "daily aspirin elderly primary prevention did not increase major bleeding",
+    "low-dose aspirin older adults no effect on major bleeding risk"
+  ]
+}

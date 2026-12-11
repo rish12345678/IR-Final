@@ -1,0 +1,10 @@
+{
+  "claim_id": "E07",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing air quality \"no statistically significant\" effect",
+    "congestion pricing air quality \"meta-analysis\" \"publication bias\"",
+    "congestion pricing air quality \"null effect\" \"failed to replicate\""
+  ]
+}

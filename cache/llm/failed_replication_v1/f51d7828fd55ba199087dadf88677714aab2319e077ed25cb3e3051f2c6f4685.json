@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Rent control lowers rents for tenants living in regulated units.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"rent control lowers rents regulated units failed to replicate\",\n  \"meta-analysis rent control no statistically significant reduction in regulated rents\",\n  \"rent control lower rents for tenants publication bias null effect\"\n]"
+}

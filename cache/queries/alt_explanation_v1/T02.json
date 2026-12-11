@@ -1,0 +1,10 @@
+{
+  "claim_id": "T02",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "selection bias in AI coding assistant studies high performing teams early adopters",
+    "developers using AI code generation for simple boilerplate tasks skewing merge times",
+    "concurrent CI/CD and automated testing improvements confounding AI developer productivity"
+  ]
+}

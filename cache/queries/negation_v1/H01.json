@@ -1,0 +1,10 @@
+{
+  "claim_id": "H01",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "intermittent fasting vs continuous calorie restriction no significant difference in weight loss 12 months",
+    "intermittent fasting not superior to daily calorie restriction for weight loss",
+    "intermittent fasting showed no greater weight loss than continuous energy restriction 12 month trial"
+  ]
+}

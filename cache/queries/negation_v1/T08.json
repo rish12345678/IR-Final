@@ -1,0 +1,10 @@
+{
+  "claim_id": "T08",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open-plan offices no effect on face-to-face collaboration",
+    "moving to open-plan office did not improve face-to-face interaction",
+    "no association between open-plan offices and increased face-to-face communication"
+  ]
+}

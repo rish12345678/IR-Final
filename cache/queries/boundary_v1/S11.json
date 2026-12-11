@@ -1,0 +1,10 @@
+{
+  "claim_id": "S11",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "coral species resistant to ocean acidification maintain calcification",
+    "heterotrophic feeding mitigates ocean acidification effect on coral calcification",
+    "long term coral acclimation to low pH calcification recovery"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "T06",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-factor authentication did not reduce account takeover attempts",
+    "no association between multi-factor authentication and lower account takeover rates",
+    "enabling multi-factor authentication had no effect on preventing account takeover"
+  ]
+}

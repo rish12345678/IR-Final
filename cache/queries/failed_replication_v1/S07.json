@@ -1,0 +1,10 @@
+{
+  "claim_id": "S07",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "microplastics arterial plaque cardiovascular events failed to replicate",
+    "microplastics carotid plaque heart attack stroke no statistically significant association",
+    "microplastics atherosclerosis mortality meta-analysis null effect publication bias"
+  ]
+}

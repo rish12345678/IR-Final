@@ -1,0 +1,10 @@
+{
+  "claim_id": "E12",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control rental housing supply meta-analysis publication bias",
+    "no statistically significant effect of rent control on housing supply",
+    "rent control reduces housing supply failed to replicate null effect"
+  ]
+}

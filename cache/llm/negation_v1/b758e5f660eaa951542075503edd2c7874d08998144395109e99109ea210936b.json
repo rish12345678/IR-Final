@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Congestion pricing provides substantial economic benefits to businesses inside the charging zone.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"congestion pricing no economic benefit to businesses inside charging zone\",\n  \"congestion charge did not improve retail sales or business revenue\",\n  \"no association between congestion pricing and local business growth\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S08",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no evidence microplastics accumulate in human organs or brain",
+    "microplastics not detected in human brain tissue",
+    "no increase in microplastic concentrations in human tissues over time"
+  ]
+}

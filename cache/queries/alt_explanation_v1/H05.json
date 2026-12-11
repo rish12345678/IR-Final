@@ -1,0 +1,10 @@
+{
+  "claim_id": "H05",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do vegetarians actually have lower brain creatine levels than meat eaters",
+    "creatine supplementation memory vegetarians vs omnivores failed to replicate",
+    "creatine cognition vegetarians confounding factors baseline nutrition B12"
+  ]
+}

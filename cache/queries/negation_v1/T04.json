@@ -1,0 +1,10 @@
+{
+  "claim_id": "T04",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no longitudinal association between social media use and adolescent depressive symptoms",
+    "increased social media use did not predict later depression in adolescents",
+    "no effect of social media use on teen depression depressive symptoms predict social media"
+  ]
+}

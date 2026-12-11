@@ -1,0 +1,10 @@
+{
+  "claim_id": "H09",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods no association with weight gain",
+    "ultra-processed food diet did not increase calorie intake",
+    "no effect of ultra-processed foods on body weight"
+  ]
+}

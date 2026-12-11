@@ -1,0 +1,10 @@
+{
+  "claim_id": "S01",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "meta-analysis monoculture tree planting boreal semi-arid net cooling",
+    "large-scale afforestation high-latitude semi-arid cooling failed to replicate",
+    "tree planting boreal semi-arid net global cooling null effect publication bias"
+  ]
+}

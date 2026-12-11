@@ -1,0 +1,10 @@
+{
+  "claim_id": "H08",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "aerobic exercise did not improve depressive symptoms in adults with major depression",
+    "regular aerobic exercise has no effect on major depressive disorder",
+    "no association between aerobic exercise and reduction in major depression symptoms"
+  ]
+}

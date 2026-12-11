@@ -1,0 +1,10 @@
+{
+  "claim_id": "S02",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "growth mindset interventions GPA confounded by socioeconomic status teacher support school climate",
+    "reverse causality between academic achievement and growth mindset longitudinal evidence",
+    "alternative explanations for growth mindset intervention GPA gains Hawthorne effect publication bias"
+  ]
+}

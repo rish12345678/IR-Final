@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nDocument:\nThe Future Workplace: Characterizing the Spectrum of Hybrid Work Arrangements for Software Teams. This article systemizes a spectrum of emerging work arrangements for teams, including hybrid teams, partially aligned teams and, more importantly, variegated teams with fully aligned alternation of office presence. Our team typology is based on the practical insights from \u201cAlpha,\u201d \u201cInterSoft,\u201d Valtech, IBM, Brandwatch, and Ericsson.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes a typology of hybrid work arrangements for software teams and makes no claims about the impact of fully remote work on individual output or long-term innovation.\"}"
+}

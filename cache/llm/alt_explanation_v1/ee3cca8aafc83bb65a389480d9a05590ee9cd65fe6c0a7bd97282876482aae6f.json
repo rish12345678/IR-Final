@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: School smartphone bans reduce students' overall daily phone and social media use.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do schools with smartphone bans also have stricter parental screen time rules\",\n  \"selection bias in schools that adopt phone bans preexisting student phone use\",\n  \"do students underreport daily phone use on surveys when schools ban phones\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E11",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control no effect on rents in regulated units",
+    "rent control did not lower rents for tenants in controlled apartments",
+    "no association between rent control and reduced rents in regulated housing"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Microplastics accumulate in human organs, including the brain, at high and rising concentrations.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"brain lipids false positive microplastic detection pyrolysis\",\n  \"laboratory and autopsy contamination explaining microplastics in human organs\",\n  \"rising microplastics in human tissue improved detection methods vs true accumulation\"\n]"
+}

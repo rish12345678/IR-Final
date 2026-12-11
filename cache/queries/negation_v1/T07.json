@@ -1,0 +1,10 @@
+{
+  "claim_id": "T07",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-factor authentication has no effect on data breach risk",
+    "no association between multi-factor authentication adoption and reduced data breaches",
+    "implementing multi-factor authentication did not improve data breach prevention"
+  ]
+}

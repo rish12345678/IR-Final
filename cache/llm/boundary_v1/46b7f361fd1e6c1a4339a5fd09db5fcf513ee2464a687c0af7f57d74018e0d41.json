@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Adopting multi-factor authentication substantially reduces an organization's risk of data breaches.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"when does multi-factor authentication fail to prevent data breaches\",\n  \"data breaches despite multi-factor authentication session hijacking MFA fatigue\",\n  \"limitations of SMS multi-factor authentication in stopping organizational breaches\"\n]"
+}

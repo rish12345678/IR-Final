@@ -1,0 +1,10 @@
+{
+  "claim_id": "H02",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "vitamin D supplementation major cardiovascular events older adults failed to replicate",
+    "meta-analysis daily vitamin D cardiovascular events no statistically significant reduction",
+    "vitamin D cardiovascular disease healthy older adults null effect publication bias"
+  ]
+}

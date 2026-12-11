@@ -1,0 +1,10 @@
+{
+  "claim_id": "T06",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do MFA effectiveness studies control for security conscious user behavior",
+    "account takeover drop after MFA caused by conditional access or anomaly detection",
+    "do attackers fail against MFA or just shift to accounts without MFA"
+  ]
+}

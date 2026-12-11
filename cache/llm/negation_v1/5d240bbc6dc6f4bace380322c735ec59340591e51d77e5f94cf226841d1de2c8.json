@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Planting cover crops increases the yields of the following cash crop.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cover crops did not improve cash crop yields\",\n  \"no effect of planting cover crops on following cash crop yield\",\n  \"cover crops no significant increase in subsequent crop yield\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "H02",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "vitamin D supplementation no effect on major cardiovascular events in healthy older adults",
+    "daily vitamin D did not reduce cardiovascular events in older adults",
+    "no association between daily vitamin D supplementation and major cardiovascular events older adults"
+  ]
+}

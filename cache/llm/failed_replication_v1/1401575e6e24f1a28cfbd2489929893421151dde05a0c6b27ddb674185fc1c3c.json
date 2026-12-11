@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Adopting expansive postures increases people's self-reported feelings of power and confidence.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"expansive postures feelings of power confidence failed to replicate\",\n  \"power posing self-reported power meta-analysis publication bias\",\n  \"no statistically significant null effect expansive postures power confidence\"\n]"
+}

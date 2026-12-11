@@ -1,0 +1,10 @@
+{
+  "claim_id": "S09",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "power posing no effect on testosterone and cortisol",
+    "holding an expansive power pose did not raise testosterone or lower cortisol",
+    "no association between power posing and hormone levels"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Cover crops simultaneously increase soil carbon storage and crop yields.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cover crops reduce cash crop yield semi-arid dryland water depletion\",\n  \"cover crops fail to increase soil organic carbon short term duration\",\n  \"cover crops trade-off soil carbon storage yield drag cereal rye corn\"\n]"
+}

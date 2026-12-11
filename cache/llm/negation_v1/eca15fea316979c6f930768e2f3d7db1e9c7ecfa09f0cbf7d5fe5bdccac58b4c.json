@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Regular aerobic exercise produces a moderate reduction in depressive symptoms in adults with major depression.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"aerobic exercise did not improve depressive symptoms in adults with major depression\",\n  \"regular aerobic exercise has no effect on major depressive disorder\",\n  \"no association between aerobic exercise and reduction in major depression symptoms\"\n]"
+}

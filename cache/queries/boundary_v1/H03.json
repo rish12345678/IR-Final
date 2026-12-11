@@ -1,0 +1,10 @@
+{
+  "claim_id": "H03",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "moderate red wine consumption all-cause mortality no benefit adults under 40",
+    "moderate wine consumption mortality risk no protective effect Mendelian randomization",
+    "moderate daily alcohol consumption mortality risk women cancer vs lifetime abstainers"
+  ]
+}

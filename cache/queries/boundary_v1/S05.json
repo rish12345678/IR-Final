@@ -1,0 +1,10 @@
+{
+  "claim_id": "S05",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops reduce following cash crop yield in dryland or arid climates",
+    "cereal rye cover crop decreases subsequent corn yield nitrogen immobilization",
+    "short term cover cropping cash crop yield penalty or no yield increase"
+  ]
+}

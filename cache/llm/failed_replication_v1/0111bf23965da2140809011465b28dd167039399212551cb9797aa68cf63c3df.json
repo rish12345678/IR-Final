@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Expanding large language model context windows beyond 128k tokens eliminates the need for external retrieval-augmented generation (RAG) pipelines.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"long context LLM eliminates RAG \\\"failed to replicate\\\"\",\n  \"long context window vs retrieval-augmented generation \\\"meta-analysis\\\" \\\"publication bias\\\"\",\n  \"128k context window replaces RAG \\\"no statistically significant\\\" \\\"null effect\\\"\"\n]"
+}

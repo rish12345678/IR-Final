@@ -1,0 +1,10 @@
+{
+  "claim_id": "E11",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cases where rent controlled units cost more than market rate",
+    "rent control causes higher initial rents for new tenants in regulated units",
+    "rent control key money and side payments raising effective rent for tenants"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "H06",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "probiotics no effect on depressive symptoms major depressive disorder",
+    "probiotic supplementation did not improve major depressive disorder in adults",
+    "no significant reduction in depression symptoms with probiotics clinical trial"
+  ]
+}

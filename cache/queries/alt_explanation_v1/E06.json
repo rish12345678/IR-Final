@@ -1,0 +1,10 @@
+{
+  "claim_id": "E06",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "did congestion pricing cause traffic reductions or were transit upgrades and pre-existing trends responsible",
+    "impact of fuel prices remote work and economic shifts vs congestion pricing on downtown traffic",
+    "why did traffic congestion return in London despite the congestion charge"
+  ]
+}

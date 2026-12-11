@@ -1,0 +1,10 @@
+{
+  "claim_id": "E03",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "electric vehicle tax credits inframarginal high income buyers cost per ton of CO2",
+    "net carbon emissions of electric vehicles in coal heavy electricity grids",
+    "electric vehicle purchase subsidies cost effectiveness in low annual mileage households"
+  ]
+}

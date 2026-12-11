@@ -1,0 +1,10 @@
+{
+  "claim_id": "H07",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-strain vs single-strain probiotics depression higher CFU dosage or prebiotics",
+    "confounding factors in probiotic trials for depression baseline severity and antidepressant use",
+    "publication bias and placebo response in multi-strain probiotic depression meta-analysis"
+  ]
+}

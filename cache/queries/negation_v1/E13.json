@@ -1,0 +1,10 @@
+{
+  "claim_id": "E13",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "rent control no effect on unregulated rents",
+    "rent control did not increase rents in uncontrolled housing",
+    "no evidence rent control raises uncontrolled market rents"
+  ]
+}

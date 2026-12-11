@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Moving employees into open-plan offices increases face-to-face collaboration.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do open-plan offices reduce face-to-face collaboration for software developers\",\n  \"long-term decline in face-to-face interaction after moving to open-plan office\",\n  \"how high noise and density in open-plan offices hinder employee collaboration\"\n]"
+}

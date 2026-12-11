@@ -1,0 +1,10 @@
+{
+  "claim_id": "S11",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ocean acidification no effect on coral calcification rate",
+    "low pH did not reduce calcification in reef-building corals",
+    "no significant impact of ocean acidification on reef coral calcification"
+  ]
+}

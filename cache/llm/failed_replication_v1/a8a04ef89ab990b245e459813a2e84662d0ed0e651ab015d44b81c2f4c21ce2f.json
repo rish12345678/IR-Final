@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Adopting multi-factor authentication substantially reduces an organization's risk of data breaches.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"multi-factor authentication data breach risk no statistically significant effect\",\n  \"meta-analysis multi-factor authentication data breaches publication bias\",\n  \"multi-factor authentication reduces data breaches failed to replicate null effect\"\n]"
+}

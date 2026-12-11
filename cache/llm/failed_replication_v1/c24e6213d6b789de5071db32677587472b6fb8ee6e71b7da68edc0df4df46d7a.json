@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Creatine supplementation improves memory more in vegetarians than in meat-eaters.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"creatine supplementation memory vegetarians failed to replicate\",\n  \"creatine memory vegetarians meat-eaters meta-analysis null effect\",\n  \"creatine cognition vegetarians omnivores no statistically significant difference\"\n]"
+}

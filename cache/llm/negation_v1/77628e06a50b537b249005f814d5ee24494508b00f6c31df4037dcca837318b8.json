@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: In healthy older adults, daily low-dose aspirin causes more harm through major bleeding than it prevents in cardiovascular events.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"low-dose aspirin healthy older adults no association with major bleeding\",\n  \"daily aspirin elderly primary prevention did not increase major bleeding\",\n  \"low-dose aspirin older adults no effect on major bleeding risk\"\n]"
+}

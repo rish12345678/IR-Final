@@ -1,0 +1,10 @@
+{
+  "claim_id": "E13",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do rising housing costs lead cities to adopt rent control rather than rent control causing higher rents",
+    "restrictive zoning and housing supply shortages explaining high uncontrolled rents instead of rent control",
+    "neighborhood gentrification and demand shocks confounding rent control spillover effects on market rate rents"
+  ]
+}

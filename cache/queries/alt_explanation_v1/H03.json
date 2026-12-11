@@ -1,0 +1,10 @@
+{
+  "claim_id": "H03",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "sick quitter hypothesis alcohol abstinence mortality bias",
+    "socioeconomic status lifestyle confounders moderate red wine health benefits",
+    "mendelian randomization moderate alcohol consumption mortality risk"
+  ]
+}

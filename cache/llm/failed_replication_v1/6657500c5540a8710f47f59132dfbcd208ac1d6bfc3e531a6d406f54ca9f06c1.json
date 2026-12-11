@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Municipal minimum wage increases consistently cause substantial reductions in low-skilled retail and food-service employment.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"municipal minimum wage increases retail food service employment null effect\",\n  \"local minimum wage employment reductions meta-analysis publication bias\",\n  \"city minimum wage job losses restaurant retail failed to replicate no statistically significant\"\n]"
+}

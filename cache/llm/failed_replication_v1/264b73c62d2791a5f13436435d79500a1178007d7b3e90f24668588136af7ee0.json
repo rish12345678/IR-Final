@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Problematic social media use is a stronger predictor of adolescent depression than total time spent on social media.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"problematic social media use screen time adolescent depression failed to replicate\",\n  \"meta-analysis problematic social media use total time adolescent depression publication bias\",\n  \"problematic social media use versus time spent adolescent depression null effect no statistically significant\"\n]"
+}

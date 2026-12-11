@@ -1,0 +1,10 @@
+{
+  "claim_id": "S09",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "power posing fails to raise testosterone or lower cortisol during stressful tasks",
+    "expansive posture testosterone cortisol null effect in men vs women",
+    "power pose duration two minutes hormone levels no effect replication"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E04",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "four-day work week studies selection bias already profitable companies",
+    "four-day work week productivity gains from cutting meetings and workflow changes",
+    "four-day work week Hawthorne effect short-term novelty productivity bias"
+  ]
+}

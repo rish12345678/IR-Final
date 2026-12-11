@@ -1,0 +1,10 @@
+{
+  "claim_id": "T11",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "school smartphone ban mental health confounding factors socioeconomic status",
+    "school phone ban student wellbeing alternative explanations concurrent policies",
+    "schools that ban phones baseline student mental health selection bias"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Cover crops simultaneously increase soil carbon storage and crop yields.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cover crops soil carbon crop yield meta-analysis no statistically significant\",\n  \"cover crops soil organic carbon crop yields null effect failed to replicate\",\n  \"cover crops carbon storage crop yield publication bias meta-analysis\"\n]"
+}

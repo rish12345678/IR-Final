@@ -1,0 +1,10 @@
+{
+  "claim_id": "H13",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "daily low-dose aspirin colorectal cancer older adults no benefit",
+    "short-term aspirin use fails to reduce colorectal cancer risk",
+    "low-dose aspirin does not prevent colorectal cancer in diabetes or primary prevention trials"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E04",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "four-day work week without pay cut did not improve productivity",
+    "4-day work week no effect on employee productivity",
+    "study four day work week no significant increase in productivity"
+  ]
+}

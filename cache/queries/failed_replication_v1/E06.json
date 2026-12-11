@@ -1,0 +1,10 @@
+{
+  "claim_id": "E06",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing lasting traffic congestion reduction failed to replicate",
+    "meta-analysis congestion pricing traffic congestion publication bias",
+    "congestion pricing charging zone no statistically significant long-term reduction null effect"
+  ]
+}

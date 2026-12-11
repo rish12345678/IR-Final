@@ -1,0 +1,10 @@
+{
+  "claim_id": "H08",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "reverse causation between physical activity and depressive symptoms",
+    "social interaction and expectation bias in exercise trials for depression",
+    "confounders explaining lower depression rates in physically active adults"
+  ]
+}

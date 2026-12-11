@@ -1,0 +1,10 @@
+{
+  "claim_id": "E02",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "fully remote work software engineering productivity \"failed to replicate\"",
+    "remote work knowledge workers innovation output \"no statistically significant\" effect",
+    "remote work productivity long-term innovation meta-analysis \"null effect\" \"publication bias\""
+  ]
+}

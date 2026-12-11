@@ -1,0 +1,10 @@
+{
+  "claim_id": "H08",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "aerobic exercise major depression failed to replicate",
+    "meta-analysis aerobic exercise depressive symptoms publication bias null effect",
+    "aerobic exercise major depression no statistically significant reduction"
+  ]
+}

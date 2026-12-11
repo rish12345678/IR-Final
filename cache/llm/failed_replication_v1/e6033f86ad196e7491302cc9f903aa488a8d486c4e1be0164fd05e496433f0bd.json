@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Regular aerobic exercise produces a moderate reduction in depressive symptoms in adults with major depression.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"aerobic exercise major depression failed to replicate\",\n  \"meta-analysis aerobic exercise depressive symptoms publication bias null effect\",\n  \"aerobic exercise major depression no statistically significant reduction\"\n]"
+}

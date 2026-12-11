@@ -1,0 +1,10 @@
+{
+  "claim_id": "T05",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no difference between problematic social media use and time spent predicting adolescent depression",
+    "problematic social media use no association with adolescent depression after controlling for screen time",
+    "time spent on social media stronger predictor of adolescent depression no effect of problematic use"
+  ]
+}

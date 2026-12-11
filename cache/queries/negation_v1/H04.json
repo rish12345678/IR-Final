@@ -1,0 +1,10 @@
+{
+  "claim_id": "H04",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "creatine supplementation no effect on memory in older adults",
+    "daily creatine did not improve memory in adults over 60",
+    "no association between creatine supplementation and memory in the elderly"
+  ]
+}

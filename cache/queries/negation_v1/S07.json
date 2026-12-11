@@ -1,0 +1,10 @@
+{
+  "claim_id": "S07",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "microplastics in arterial plaque no association with heart attack or stroke",
+    "microplastics in plaque do not increase risk of cardiovascular death",
+    "no effect of microplastics in carotid plaque on cardiovascular events"
+  ]
+}

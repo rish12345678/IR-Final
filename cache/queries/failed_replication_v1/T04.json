@@ -1,0 +1,10 @@
+{
+  "claim_id": "T04",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "social media use adolescent depression failed to replicate longitudinal effect",
+    "meta-analysis social media adolescent depressive symptoms null effect",
+    "social media teen depression publication bias no statistically significant association"
+  ]
+}

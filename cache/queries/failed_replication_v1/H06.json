@@ -1,0 +1,10 @@
+{
+  "claim_id": "H06",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "probiotics major depressive disorder no statistically significant reduction in depressive symptoms",
+    "probiotic supplementation depression meta-analysis publication bias null effect",
+    "probiotics adults major depressive disorder failed to replicate depressive symptoms"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E02",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "fully remote work did not improve software engineer productivity",
+    "remote work transition had no effect on long-term innovation in knowledge work",
+    "no association between working fully remotely and increased developer output"
+  ]
+}

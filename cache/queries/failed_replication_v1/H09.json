@@ -1,0 +1,10 @@
+{
+  "claim_id": "H09",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods weight gain calorie intake failed to replicate",
+    "meta-analysis ultra-processed foods weight gain no statistically significant effect",
+    "ultra-processed diet calorie intake weight gain null effect publication bias"
+  ]
+}

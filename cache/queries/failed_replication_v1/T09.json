@@ -1,0 +1,10 @@
+{
+  "claim_id": "T09",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open-plan offices employee productivity failed to replicate",
+    "open-plan vs enclosed offices productivity no statistically significant difference",
+    "meta-analysis open-plan office productivity null effect publication bias"
+  ]
+}

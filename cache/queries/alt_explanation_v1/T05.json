@@ -1,0 +1,10 @@
+{
+  "claim_id": "T05",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "does adolescent depression cause problematic social media use longitudinal bidirectional",
+    "preexisting mental health neuroticism confounding problematic social media use adolescent depression",
+    "symptom overlap between problematic social media use scales and depression"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E11",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do long term tenants pay lower rent without rent control",
+    "does deferred maintenance and lower quality explain lower rents in rent controlled apartments",
+    "building age and housing stock selection bias in rent control studies"
+  ]
+}

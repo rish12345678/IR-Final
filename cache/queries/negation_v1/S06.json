@@ -1,0 +1,10 @@
+{
+  "claim_id": "S06",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops no effect on soil carbon storage and crop yields",
+    "cover crops did not improve soil organic carbon or crop yield",
+    "no association between cover crops and increased soil carbon or crop yields"
+  ]
+}

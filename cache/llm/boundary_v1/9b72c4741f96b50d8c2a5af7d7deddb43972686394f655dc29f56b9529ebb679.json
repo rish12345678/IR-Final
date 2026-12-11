@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Brief growth-mindset interventions reliably produce substantial improvements in overall student grade point averages across general school populations.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"meta-analysis brief growth mindset intervention small or null effect on overall GPA\",\n  \"student subgroups and school climates where growth mindset interventions fail to improve grades\",\n  \"long-term fade-out of brief growth mindset intervention effects on academic achievement\"\n]"
+}

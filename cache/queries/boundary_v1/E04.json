@@ -1,0 +1,10 @@
+{
+  "claim_id": "E04",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "why the four-day work week fails in healthcare manufacturing and retail",
+    "long-term studies four-day work week productivity decline and burnout",
+    "four-day work week without pay cut drawbacks for small businesses and hourly workers"
+  ]
+}

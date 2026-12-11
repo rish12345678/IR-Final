@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Ocean acidification reduces the calcification rate of reef-building corals.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ocean acidification coral calcification \\\"failed to replicate\\\"\",\n  \"ocean acidification reef-building corals calcification \\\"no statistically significant\\\" effect\",\n  \"ocean acidification coral calcification meta-analysis \\\"publication bias\\\"\"\n]"
+}

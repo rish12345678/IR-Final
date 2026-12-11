@@ -1,0 +1,10 @@
+{
+  "claim_id": "S04",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops no effect on soil organic carbon stocks in cropland",
+    "planting cover crops did not increase soil organic carbon",
+    "cover cropping no significant change in cropland soil organic carbon"
+  ]
+}

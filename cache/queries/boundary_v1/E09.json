@@ -1,0 +1,10 @@
+{
+  "claim_id": "E09",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "unconditional cash transfers increase labor supply and earnings in developing countries",
+    "effect of small unconditional cash transfer amounts on employment",
+    "long-term impact of unconditional cash transfers on youth employment and earnings"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Adopting multi-factor authentication substantially reduces an organization's risk of data breaches.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do organizations with MFA have fewer data breaches due to overall security maturity\",\n  \"selection bias and confounding variables in studies linking MFA to reduced data breaches\",\n  \"alternative security controls like patching and endpoint detection explaining lower breach rates with MFA\"\n]"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Holding an expansive power pose for two minutes raises testosterone and lowers cortisol.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"power posing no effect on testosterone and cortisol\",\n  \"holding an expansive power pose did not raise testosterone or lower cortisol\",\n  \"no association between power posing and hormone levels\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S02",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "meta-analysis brief growth mindset intervention small or null effect on overall GPA",
+    "student subgroups and school climates where growth mindset interventions fail to improve grades",
+    "long-term fade-out of brief growth mindset intervention effects on academic achievement"
+  ]
+}

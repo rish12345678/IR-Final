@@ -1,0 +1,10 @@
+{
+  "claim_id": "S01",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "monoculture tree planting in boreal and semi-arid regions has no net cooling effect",
+    "afforestation in high-latitude boreal and semi-arid regions did not produce global cooling",
+    "no association between large-scale tree planting in boreal semi-arid regions and net cooling"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S02",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "growth mindset interventions grade point average failed to replicate",
+    "meta-analysis growth mindset intervention academic achievement null effect",
+    "growth mindset intervention student GPA no statistically significant effect publication bias"
+  ]
+}

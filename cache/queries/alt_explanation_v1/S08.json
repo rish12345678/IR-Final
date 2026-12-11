@@ -1,0 +1,10 @@
+{
+  "claim_id": "S08",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "brain lipids false positive microplastic detection pyrolysis",
+    "laboratory and autopsy contamination explaining microplastics in human organs",
+    "rising microplastics in human tissue improved detection methods vs true accumulation"
+  ]
+}

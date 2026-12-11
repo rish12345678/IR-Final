@@ -1,0 +1,10 @@
+{
+  "claim_id": "H13",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "aspirin colorectal cancer healthy user bias colonoscopy screening confounding",
+    "does aspirin induced gastrointestinal bleeding lead to earlier polyp removal detection bias",
+    "reverse causation aspirin colorectal cancer stopping medication due to anemia or bleeding"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Moving employees to a four-day work week without a pay cut increases their productivity.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"four-day work week productivity failed to replicate\",\n  \"four-day work week no statistically significant effect on productivity\",\n  \"four-day workweek productivity meta-analysis publication bias null effect\"\n]"
+}

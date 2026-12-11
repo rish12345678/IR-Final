@@ -1,0 +1,10 @@
+{
+  "claim_id": "E08",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing negative impact on retail sales and small businesses inside zone",
+    "congestion pricing harms businesses in cities with poor public transit alternatives",
+    "short term revenue decline for businesses after congestion pricing implementation"
+  ]
+}

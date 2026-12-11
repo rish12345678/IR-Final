@@ -1,0 +1,10 @@
+{
+  "claim_id": "T10",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do schools that ban cell phones already have higher test scores",
+    "confounding variables in studies on school smartphone bans and grades",
+    "other school reforms introduced with phone bans improving student achievement"
+  ]
+}

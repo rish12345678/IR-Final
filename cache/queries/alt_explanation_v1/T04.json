@@ -1,0 +1,10 @@
+{
+  "claim_id": "T04",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "does teen depression cause more social media use longitudinal study",
+    "confounders explaining link between adolescent social media use and depression",
+    "alternative explanations for social media and adolescent depressive symptoms sleep offline stress"
+  ]
+}

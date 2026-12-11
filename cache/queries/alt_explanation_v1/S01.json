@@ -1,0 +1,10 @@
+{
+  "claim_id": "S01",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "boreal and semi-arid afforestation albedo effect net global warming",
+    "confounding factors in afforestation cooling studies climate variability and CO2 fertilization",
+    "monoculture tree planting soil carbon loss and evaporative cooling vs global warming"
+  ]
+}

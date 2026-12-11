@@ -1,0 +1,10 @@
+{
+  "claim_id": "E08",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "congestion pricing economic impact businesses \"no statistically significant\"",
+    "meta-analysis congestion charge retail business revenue \"null effect\"",
+    "congestion pricing economic benefits local businesses \"failed to replicate\" OR \"publication bias\""
+  ]
+}

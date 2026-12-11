@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Congestion pricing measurably improves air quality inside the charging zone.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"did vehicle fleet modernization or low emission zones cause air quality gains in congestion zones\",\n  \"confounding factors weather and economic shifts in congestion pricing air quality studies\",\n  \"cities adopting congestion pricing already had declining traffic and emissions trends\"\n]"
+}

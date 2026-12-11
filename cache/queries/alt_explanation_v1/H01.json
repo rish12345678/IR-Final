@@ -1,0 +1,10 @@
+{
+  "claim_id": "H01",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "intermittent fasting vs continuous calorie restriction weight loss when total calories are matched",
+    "dropout rates and adherence bias in 12 month intermittent fasting trials",
+    "confounding effects of physical activity and diet quality in intermittent fasting weight loss studies"
+  ]
+}

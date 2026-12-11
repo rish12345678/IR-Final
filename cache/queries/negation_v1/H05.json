@@ -1,0 +1,10 @@
+{
+  "claim_id": "H05",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "creatine supplementation did not improve memory in vegetarians compared to meat-eaters",
+    "no difference in creatine memory effects between vegetarians and omnivores",
+    "creatine supplementation no effect on memory in vegetarians"
+  ]
+}

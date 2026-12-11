@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Open-plan offices reduce employee productivity compared with enclosed offices.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"confounding factors open plan office productivity job seniority selection bias\",\n  \"companies adopt open plan offices cost cutting downsizing lower productivity\",\n  \"office overcrowding management practices vs open plan layout productivity\"\n]"
+}

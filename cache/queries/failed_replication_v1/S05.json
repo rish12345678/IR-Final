@@ -1,0 +1,10 @@
+{
+  "claim_id": "S05",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "meta-analysis cover crops cash crop yield null effect",
+    "cover crops subsequent crop yield no statistically significant increase",
+    "cover crops increase cash crop yield failed to replicate publication bias"
+  ]
+}

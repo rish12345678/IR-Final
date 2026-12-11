@@ -1,0 +1,10 @@
+{
+  "claim_id": "E05",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "four-day work week trials selection bias healthy companies lower burnout",
+    "does four-day work week reduce burnout or is it cutting meetings and workflow optimization",
+    "four-day work week burnout reduction Hawthorne effect temporary"
+  ]
+}

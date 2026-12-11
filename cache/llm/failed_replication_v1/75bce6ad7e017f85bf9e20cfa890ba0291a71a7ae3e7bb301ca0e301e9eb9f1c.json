@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"fully remote work software engineering productivity \\\"failed to replicate\\\"\",\n  \"remote work knowledge workers innovation output \\\"no statistically significant\\\" effect\",\n  \"remote work productivity long-term innovation meta-analysis \\\"null effect\\\" \\\"publication bias\\\"\"\n]"
+}

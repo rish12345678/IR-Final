@@ -1,0 +1,10 @@
+{
+  "claim_id": "H10",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods mortality no statistically significant association",
+    "ultra-processed foods all-cause mortality meta-analysis publication bias",
+    "ultra-processed foods early death failed to replicate"
+  ]
+}

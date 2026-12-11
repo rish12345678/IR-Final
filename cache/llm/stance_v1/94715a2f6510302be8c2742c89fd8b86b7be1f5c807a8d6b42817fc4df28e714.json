@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Municipal minimum wage increases consistently cause substantial reductions in low-skilled retail and food-service employment.\n\nDocument:\nThe Local Aggregate Effects of Minimum Wage Increases. Using variation in minimum wages across cities and controlling for differences in business\u2010cycle factors and long\u2010run local economic trends, we find that following minimum wage increases, both, prices and nominal spending rise modestly. These gains are larger for certain subcategories of goods such as food away from home and in locations where low\u2010wage workers account for a larger share of employment. Further, minimum wage increases are associated with reduced total debt among households with low credit scores, higher auto debt, and increased access to credit.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effects of municipal minimum wage increases on prices, nominal spending, and household debt/credit, without addressing employment impacts.\"}"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Brief growth-mindset interventions reliably produce substantial improvements in overall student grade point averages across general school populations.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"growth mindset interventions GPA confounded by socioeconomic status teacher support school climate\",\n  \"reverse causality between academic achievement and growth mindset longitudinal evidence\",\n  \"alternative explanations for growth mindset intervention GPA gains Hawthorne effect publication bias\"\n]"
+}

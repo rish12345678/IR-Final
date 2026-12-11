@@ -1,0 +1,10 @@
+{
+  "claim_id": "T08",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open-plan offices face-to-face collaboration failed to replicate",
+    "meta-analysis open-plan office layout employee collaboration null effect",
+    "moving to open-plan offices face-to-face interaction no statistically significant increase"
+  ]
+}

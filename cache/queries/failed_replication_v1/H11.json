@@ -1,0 +1,10 @@
+{
+  "claim_id": "H11",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods hyper-palatable overeating failed to replicate",
+    "meta-analysis ultra-processed foods energy-dense no statistically significant difference calorie intake",
+    "ultra-processed food overeating palatability null effect publication bias"
+  ]
+}

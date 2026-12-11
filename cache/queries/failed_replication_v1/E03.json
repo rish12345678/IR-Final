@@ -1,0 +1,10 @@
+{
+  "claim_id": "E03",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "meta-analysis publication bias electric vehicle tax credits carbon emissions cost-effectiveness",
+    "electric vehicle purchase subsidies net carbon emissions reduction no statistically significant null effect",
+    "failed to replicate cost-effectiveness of electric vehicle tax credits reducing carbon emissions"
+  ]
+}

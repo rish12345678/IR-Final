@@ -1,0 +1,10 @@
+{
+  "claim_id": "T03",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no association between heavy social media use and depression or anxiety in teenagers",
+    "spending more than three hours a day on social media no effect on adolescent mental health",
+    "social media use does not increase risk of teen depression and anxiety"
+  ]
+}

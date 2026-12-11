@@ -1,0 +1,10 @@
+{
+  "claim_id": "T08",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open office collaboration increase explained by simultaneous agile management or culture changes",
+    "do collaborative companies choose open plan offices rather than offices causing collaboration",
+    "team co-location vs open floor plan what actually drives face to face interaction"
+  ]
+}

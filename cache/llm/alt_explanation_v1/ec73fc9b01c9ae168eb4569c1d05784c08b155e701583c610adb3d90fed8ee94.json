@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Large-scale monoculture tree planting in high-latitude boreal and semi-arid regions consistently produces net global cooling.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"boreal and semi-arid afforestation albedo effect net global warming\",\n  \"confounding factors in afforestation cooling studies climate variability and CO2 fertilization\",\n  \"monoculture tree planting soil carbon loss and evaporative cooling vs global warming\"\n]"
+}

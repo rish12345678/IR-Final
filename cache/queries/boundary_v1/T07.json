@@ -1,0 +1,10 @@
+{
+  "claim_id": "T07",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "when does multi-factor authentication fail to prevent data breaches",
+    "data breaches despite multi-factor authentication session hijacking MFA fatigue",
+    "limitations of SMS multi-factor authentication in stopping organizational breaches"
+  ]
+}

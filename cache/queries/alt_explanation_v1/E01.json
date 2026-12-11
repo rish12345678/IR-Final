@@ -1,0 +1,10 @@
+{
+  "claim_id": "E01",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "impact of rising commercial rents and gentrification on retail and restaurant closures",
+    "e-commerce and self-checkout automation driving retail and food service job losses",
+    "local economic trends confounding municipal minimum wage employment studies"
+  ]
+}

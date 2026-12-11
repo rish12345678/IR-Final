@@ -1,0 +1,10 @@
+{
+  "claim_id": "S06",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops reduce cash crop yield semi-arid dryland water depletion",
+    "cover crops fail to increase soil organic carbon short term duration",
+    "cover crops trade-off soil carbon storage yield drag cereal rye corn"
+  ]
+}

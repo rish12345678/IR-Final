@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Unconditional cash transfers reduce recipients' employment and earnings.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"local labor market shocks confounding unconditional cash transfer employment studies\",\n  \"reverse causality unemployment selection bias unconditional cash transfer recipients\",\n  \"unconditional cash transfers shift from formal wage work to self-employment education or caregiving\"\n]"
+}

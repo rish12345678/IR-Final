@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Ultra-processed foods cause overeating mainly because they are engineered to be hyper-palatable and energy-dense.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ultra-processed foods hyper-palatable overeating failed to replicate\",\n  \"meta-analysis ultra-processed foods energy-dense no statistically significant difference calorie intake\",\n  \"ultra-processed food overeating palatability null effect publication bias\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "T10",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "school smartphone ban no effect on high achieving students test scores",
+    "partial smartphone ban in schools does not improve academic performance",
+    "long term effects of school phone bans no improvement in grades"
+  ]
+}

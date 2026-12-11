@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Regular aerobic exercise produces a moderate reduction in depressive symptoms in adults with major depression.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"aerobic exercise no benefit severe or treatment-resistant major depression\",\n  \"unsupervised home-based aerobic exercise fails to reduce depressive symptoms in adults\",\n  \"low dose aerobic exercise no significant effect major depressive disorder long-term follow-up\"\n]"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Open-plan offices reduce employee productivity compared with enclosed offices.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"open-plan offices improve employee productivity compared with enclosed offices\",\n  \"open-plan offices have no effect on employee productivity compared to enclosed offices\",\n  \"no association between open-plan offices and reduced employee productivity\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "S04",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops fail to increase soil organic carbon arid semi-arid",
+    "no effect of cover crops on soil organic carbon conventional tillage short-term",
+    "cover crops soil organic carbon priming effect neutral or negative"
+  ]
+}

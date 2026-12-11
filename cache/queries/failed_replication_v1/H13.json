@@ -1,0 +1,10 @@
+{
+  "claim_id": "H13",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "low-dose aspirin colorectal cancer risk failed to replicate",
+    "daily low-dose aspirin colorectal cancer mortality no statistically significant",
+    "aspirin colorectal cancer prevention meta-analysis null effect publication bias"
+  ]
+}

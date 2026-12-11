@@ -1,0 +1,10 @@
+{
+  "claim_id": "S05",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cover crops cash crop yield selection bias farmer management",
+    "confounding factors cover crop yield increase tillage fertilizer soil quality",
+    "do high yielding farms adopt cover crops reverse causality"
+  ]
+}

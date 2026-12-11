@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Ultra-processed foods cause overeating mainly because they are engineered to be hyper-palatable and energy-dense.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"ultra-processed foods overeating eating rate texture vs hyper-palatability\",\n  \"socioeconomic status time scarcity confounding ultra-processed food intake and overeating\",\n  \"reverse causation stress emotional eating driving ultra-processed food consumption\"\n]"
+}

@@ -1,0 +1,10 @@
+{
+  "claim_id": "E10",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "cash transfer programs causing local price inflation hurting non-recipients",
+    "cash transfers low local multiplier effect import leakage",
+    "small or one-time cash transfers no spillover effects on non-recipients"
+  ]
+}

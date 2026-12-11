@@ -1,0 +1,10 @@
+{
+  "claim_id": "H01",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "intermittent fasting vs continuous calorie restriction 12 month weight loss no statistically significant difference",
+    "intermittent fasting greater weight loss failed to replicate meta-analysis",
+    "intermittent fasting calorie restriction long-term weight loss null effect publication bias"
+  ]
+}

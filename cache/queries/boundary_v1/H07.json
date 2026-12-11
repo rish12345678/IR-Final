@@ -1,0 +1,10 @@
+{
+  "claim_id": "H07",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "no difference single-strain vs multi-strain probiotics depressive symptoms meta-analysis",
+    "multi-strain probiotics ineffective for depressive symptoms healthy non-clinical adults",
+    "single-strain outperforms multi-strain probiotics depression clinical trial dose duration"
+  ]
+}

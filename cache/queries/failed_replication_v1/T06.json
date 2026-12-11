@@ -1,0 +1,10 @@
+{
+  "claim_id": "T06",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "multi-factor authentication account takeover \"failed to replicate\"",
+    "meta-analysis multi-factor authentication effectiveness \"no statistically significant\"",
+    "multi-factor authentication blocks account takeover \"null effect\" \"publication bias\""
+  ]
+}

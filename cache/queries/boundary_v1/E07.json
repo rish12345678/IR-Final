@@ -1,0 +1,10 @@
+{
+  "claim_id": "E07",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "London congestion charge no significant improvement in air quality",
+    "congestion pricing air quality benefits fade over time exempt vehicles",
+    "congestion charge toll too low to reduce air pollution inside zone"
+  ]
+}

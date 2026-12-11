@@ -1,0 +1,10 @@
+{
+  "claim_id": "H04",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "creatine supplementation memory older adults meta-analysis no statistically significant effect",
+    "daily creatine memory adults over 60 failed to replicate null effect",
+    "creatine supplementation memory elderly cognitive trials publication bias"
+  ]
+}

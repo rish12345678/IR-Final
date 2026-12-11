@@ -1,0 +1,10 @@
+{
+  "claim_id": "H02",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "vitamin D supplementation fails to reduce major cardiovascular events in vitamin D sufficient older adults",
+    "daily vitamin D3 supplementation no reduction in heart attack or stroke in healthy elderly randomized trial",
+    "lack of cardiovascular benefit from long term low dose vitamin D in older adults"
+  ]
+}

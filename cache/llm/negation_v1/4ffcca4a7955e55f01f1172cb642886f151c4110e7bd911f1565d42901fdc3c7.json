@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Large-scale monoculture tree planting in high-latitude boreal and semi-arid regions consistently produces net global cooling.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"monoculture tree planting in boreal and semi-arid regions has no net cooling effect\",\n  \"afforestation in high-latitude boreal and semi-arid regions did not produce global cooling\",\n  \"no association between large-scale tree planting in boreal semi-arid regions and net cooling\"\n]"
+}

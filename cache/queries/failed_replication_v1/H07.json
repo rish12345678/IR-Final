@@ -1,0 +1,10 @@
+{
+  "claim_id": "H07",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "meta-analysis multi-strain vs single-strain probiotics depression no statistically significant difference",
+    "multi-strain probiotics depressive symptoms failed to replicate null effect",
+    "probiotics depression single-strain versus multi-strain publication bias meta-analysis"
+  ]
+}

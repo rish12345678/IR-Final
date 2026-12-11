@@ -1,0 +1,10 @@
+{
+  "claim_id": "T01",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "long context window LLMs did not eliminate the need for RAG",
+    "expanding context window beyond 128k did not improve accuracy over RAG",
+    "larger context windows showed no advantage over retrieval augmented generation"
+  ]
+}

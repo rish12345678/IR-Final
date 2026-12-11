@@ -1,0 +1,10 @@
+{
+  "claim_id": "T01",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "long context LLM accuracy degradation vs RAG on multi-hop reasoning",
+    "inference latency and cost limits of long context windows compared to RAG",
+    "when long context LLMs fail to replace RAG for dynamic or massive datasets"
+  ]
+}

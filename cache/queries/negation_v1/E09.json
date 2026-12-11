@@ -1,0 +1,10 @@
+{
+  "claim_id": "E09",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "unconditional cash transfers no effect on employment and earnings",
+    "unconditional cash transfers did not reduce employment or earnings",
+    "no association between unconditional cash transfers and reduced employment"
+  ]
+}

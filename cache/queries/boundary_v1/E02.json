@@ -1,0 +1,10 @@
+{
+  "claim_id": "E02",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "negative effects of fully remote work on junior software engineers productivity",
+    "does fully remote work reduce long-term innovation in knowledge work",
+    "studies showing productivity decline over time in fully remote teams"
+  ]
+}

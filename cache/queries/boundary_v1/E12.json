@@ -1,0 +1,10 @@
+{
+  "claim_id": "E12",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "second generation rent control no effect on new housing construction",
+    "studies showing rent stabilization does not reduce rental housing supply",
+    "rent control impact on housing supply when new construction is exempt"
+  ]
+}

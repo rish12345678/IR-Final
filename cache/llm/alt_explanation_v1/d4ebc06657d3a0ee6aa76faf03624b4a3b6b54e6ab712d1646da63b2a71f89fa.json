@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "alt_explanation_v1",
+  "input": "You help find documents that challenge the causal story of a factual claim.\n\nClaim: Consumer purchase tax credits for electric vehicles are a cost-effective mechanism for reducing net vehicular carbon emissions.\n\nWrite 3 natural search queries targeting confounders, reverse causation, or alternative causal factors that could explain the same observation. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"do electric vehicle tax credits mostly go to buyers who would buy anyway\",\n  \"falling battery prices and fuel economy standards vs EV tax credits emissions\",\n  \"state ZEV mandates and environmental preferences confounding EV tax credit studies\"\n]"
+}

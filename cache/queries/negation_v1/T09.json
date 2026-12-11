@@ -1,0 +1,10 @@
+{
+  "claim_id": "T09",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "open-plan offices improve employee productivity compared with enclosed offices",
+    "open-plan offices have no effect on employee productivity compared to enclosed offices",
+    "no association between open-plan offices and reduced employee productivity"
+  ]
+}

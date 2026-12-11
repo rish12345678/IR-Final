@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "boundary_v1",
+  "input": "You help find documents that limit the scope of a factual claim.\n\nClaim: Ocean acidification has already measurably reduced coral growth on natural reefs.\n\nWrite 3 natural search queries targeting subpopulations, doses, durations, or settings where this claim fails or does not hold. Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"coral species resilient to ocean acidification maintaining calcification rates on natural reefs\",\n  \"no measurable decline in coral growth from ocean acidification in field studies\",\n  \"coral calcification unchanged or increased at natural volcanic CO2 seeps\"\n]"
+}

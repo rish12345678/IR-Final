@@ -1,0 +1,10 @@
+{
+  "claim_id": "H11",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "ultra-processed foods no effect on overeating or calorie intake",
+    "no association between hyper-palatability energy density and overeating",
+    "ultra-processed diet did not increase energy intake"
+  ]
+}

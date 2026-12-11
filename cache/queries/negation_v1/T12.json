@@ -1,0 +1,10 @@
+{
+  "claim_id": "T12",
+  "style": "negation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "school smartphone bans no effect on overall daily phone use",
+    "school phone bans did not reduce students total social media use",
+    "no association between school cellphone bans and daily screen time"
+  ]
+}

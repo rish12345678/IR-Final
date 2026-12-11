@@ -1,0 +1,10 @@
+{
+  "claim_id": "T11",
+  "style": "failed_replication",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "banning smartphones in schools mental wellbeing \"no statistically significant\" effect",
+    "school smartphone ban student mental health \"meta-analysis\" \"null effect\"",
+    "school phone bans mental wellbeing \"failed to replicate\""
+  ]
+}

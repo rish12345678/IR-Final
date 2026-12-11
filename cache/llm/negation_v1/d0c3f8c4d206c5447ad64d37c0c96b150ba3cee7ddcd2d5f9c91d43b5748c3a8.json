@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "negation_v1",
+  "input": "You help find documents that contradict a factual claim.\n\nClaim: Cash transfer programs stimulate local economies through consumer spending, producing large multiplier effects that benefit non-recipients.\n\nWrite 3 natural search queries that would retrieve documents disputing this claim. Flip the claim and use null-result vocabulary (for example \"no association\", \"did not improve\", \"no effect\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"cash transfer programs no multiplier effect on local economies\",\n  \"cash transfers did not stimulate local consumer spending or benefit non-recipients\",\n  \"no spillover effects of cash transfer programs on non-recipients\"\n]"
+}

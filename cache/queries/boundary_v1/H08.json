@@ -1,0 +1,10 @@
+{
+  "claim_id": "H08",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "aerobic exercise no benefit severe or treatment-resistant major depression",
+    "unsupervised home-based aerobic exercise fails to reduce depressive symptoms in adults",
+    "low dose aerobic exercise no significant effect major depressive disorder long-term follow-up"
+  ]
+}

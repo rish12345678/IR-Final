@@ -1,0 +1,10 @@
+{
+  "claim_id": "S01",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "high latitude boreal afforestation albedo effect net warming",
+    "semi arid dryland tree planting albedo warming water depletion",
+    "monoculture tree plantations wildfire pest mortality carbon sink reversal"
+  ]
+}

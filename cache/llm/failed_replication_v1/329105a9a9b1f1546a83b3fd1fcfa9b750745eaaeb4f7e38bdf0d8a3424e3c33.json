@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Banning smartphones in schools improves students' mental wellbeing.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"banning smartphones in schools mental wellbeing \\\"no statistically significant\\\" effect\",\n  \"school smartphone ban student mental health \\\"meta-analysis\\\" \\\"null effect\\\"\",\n  \"school phone bans mental wellbeing \\\"failed to replicate\\\"\"\n]"
+}

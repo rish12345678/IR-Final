@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "failed_replication_v1",
+  "input": "You help find documents reporting that a factual claim failed to replicate.\n\nClaim: Microplastics accumulating in human arterial plaque increase the risk of heart attack, stroke, and death.\n\nWrite 3 natural search queries using replication vocabulary (for example \"failed to replicate\", \"meta-analysis\", \"no statistically significant\", \"null effect\", \"publication bias\"). Output a JSON list of strings and nothing else.\n",
+  "output": "[\n  \"microplastics arterial plaque cardiovascular events failed to replicate\",\n  \"microplastics carotid plaque heart attack stroke no statistically significant association\",\n  \"microplastics atherosclerosis mortality meta-analysis null effect publication bias\"\n]"
+}

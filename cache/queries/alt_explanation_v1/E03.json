@@ -1,0 +1,10 @@
+{
+  "claim_id": "E03",
+  "style": "alt_explanation",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "do electric vehicle tax credits mostly go to buyers who would buy anyway",
+    "falling battery prices and fuel economy standards vs EV tax credits emissions",
+    "state ZEV mandates and environmental preferences confounding EV tax credit studies"
+  ]
+}

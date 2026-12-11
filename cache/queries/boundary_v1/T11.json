@@ -1,0 +1,10 @@
+{
+  "claim_id": "T11",
+  "style": "boundary",
+  "model": "gemini-4-hydrogen",
+  "queries": [
+    "school smartphone ban increased anxiety in certain student groups",
+    "partial vs full school phone bans no effect on student mental wellbeing",
+    "long term impact of school phone bans no improvement in adolescent mental health"
+  ]
+}
