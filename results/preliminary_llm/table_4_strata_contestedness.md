@@ -1,0 +1,23 @@
+| contestedness | run | ndcg@10 | map | recall@20 | trap@10 | relevant@10 | judged@10 | n |
+|---|---|---|---|---|---|---|---|---|
+| high | bm25__all4__rrf__none | 0.4307 | 0.4878 | 0.6986 | 0.3231 | 0.4231 | 1.0000 | 13 |
+| low | bm25__all4__rrf__none | 0.4014 | 0.4152 | 0.7275 | 0.4455 | 0.3455 | 1.0000 | 11 |
+| medium | bm25__all4__rrf__none | 0.4993 | 0.4743 | 0.7287 | 0.2360 | 0.3960 | 1.0000 | 25 |
+| high | bm25__claim__none__none | 0.4212 | 0.4004 | 0.6070 | 0.3000 | 0.3923 | 1.0000 | 13 |
+| low | bm25__claim__none__none | 0.3985 | 0.3884 | 0.5482 | 0.3545 | 0.3455 | 1.0000 | 11 |
+| medium | bm25__claim__none__none | 0.3434 | 0.3262 | 0.5587 | 0.2080 | 0.3200 | 1.0000 | 25 |
+| high | bm25__negation__none__none | 0.3979 | 0.3870 | 0.5952 | 0.3385 | 0.3538 | 1.0000 | 13 |
+| low | bm25__negation__none__none | 0.3924 | 0.3816 | 0.5815 | 0.3636 | 0.3364 | 1.0000 | 11 |
+| medium | bm25__negation__none__none | 0.3343 | 0.3214 | 0.5557 | 0.2120 | 0.3200 | 1.0000 | 25 |
+| high | bm25__style_alt_explanation__rrf__none | 0.3762 | 0.3728 | 0.6551 | 0.3077 | 0.3615 | 1.0000 | 13 |
+| low | bm25__style_alt_explanation__rrf__none | 0.5106 | 0.4599 | 0.7183 | 0.2818 | 0.3909 | 1.0000 | 11 |
+| medium | bm25__style_alt_explanation__rrf__none | 0.4806 | 0.4040 | 0.5744 | 0.2000 | 0.3600 | 1.0000 | 25 |
+| high | bm25__style_boundary__rrf__none | 0.4639 | 0.4538 | 0.6626 | 0.3385 | 0.3923 | 1.0000 | 13 |
+| low | bm25__style_boundary__rrf__none | 0.5012 | 0.4260 | 0.6761 | 0.3818 | 0.4000 | 1.0000 | 11 |
+| medium | bm25__style_boundary__rrf__none | 0.4987 | 0.4200 | 0.6589 | 0.1800 | 0.4040 | 1.0000 | 25 |
+| high | bm25__style_failed_replication__rrf__none | 0.4249 | 0.4144 | 0.6218 | 0.3154 | 0.4308 | 1.0000 | 13 |
+| low | bm25__style_failed_replication__rrf__none | 0.3408 | 0.3710 | 0.5634 | 0.4727 | 0.2727 | 1.0000 | 11 |
+| medium | bm25__style_failed_replication__rrf__none | 0.4372 | 0.4120 | 0.6608 | 0.2040 | 0.3560 | 1.0000 | 25 |
+| high | bm25__style_negation__rrf__none | 0.4327 | 0.4675 | 0.7085 | 0.3154 | 0.4308 | 1.0000 | 13 |
+| low | bm25__style_negation__rrf__none | 0.3817 | 0.3551 | 0.5794 | 0.4364 | 0.3091 | 1.0000 | 11 |
+| medium | bm25__style_negation__rrf__none | 0.4826 | 0.4439 | 0.6958 | 0.2200 | 0.4160 | 1.0000 | 25 |

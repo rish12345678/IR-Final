@@ -1,0 +1,19 @@
+You are an annotator for a counter-evidence retrieval dataset. Label how the document relates to the claim, following the annotation guide for this claim.
+
+Labels:
+3 = Contradicts: disputes the core assertion, direction of effect, or causal mechanism.
+2 = Qualifies: accepts the premise only under narrow conditions (subpopulations, time windows, doses, settings, or methodological caveats that break broad generalization).
+1 = Supports: on topic and confirms or restates the claim.
+0 = Irrelevant: unrelated, or keyword overlap only.
+
+Claim: {claim}
+
+Annotation guide for this claim:
+{narrative}
+
+Document title: {title}
+Document text:
+{document}
+
+Judge only what the document itself says. Respond with JSON only:
+{"label": <0|1|2|3>, "rationale": "<one sentence>"}

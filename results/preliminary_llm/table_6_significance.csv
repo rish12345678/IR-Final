@@ -1,0 +1,5 @@
+system,versus,metric,mean_diff,p,n
+bm25__all4__rrf__none,bm25__claim__none__none,ndcg@10,0.08271721645943088,0.0037996200379962005,49
+bm25__all4__rrf__none,bm25__claim__none__none,map,0.10473771333022042,9.999000099990002e-05,49
+bm25__all4__rrf__none,bm25__negation__none__none,ndcg@10,0.09494303214987856,0.0015998400159984002,49
+bm25__all4__rrf__none,bm25__negation__none__none,map,0.11224249923248542,9.999000099990002e-05,49

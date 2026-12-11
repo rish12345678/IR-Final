@@ -1,0 +1,8 @@
+run,ndcg@10_alt_gains
+bm25__all4__rrf__none,0.5072683468601501
+bm25__claim__none__none,0.43436394961167385
+bm25__negation__none__none,0.41710999007335775
+bm25__style_alt_explanation__rrf__none,0.4921887384777122
+bm25__style_boundary__rrf__none,0.5162578985898607
+bm25__style_failed_replication__rrf__none,0.46251553344780155
+bm25__style_negation__rrf__none,0.498458239779712
