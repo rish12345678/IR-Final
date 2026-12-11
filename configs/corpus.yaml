@@ -1,17 +1,15 @@
 # B1: corpus sources and chunking. Frozen once annotation begins.
-sources:
-  abstract:
-    provider: openalex   # or pubmed / semantic_scholar
-    per_seed_query: 30
-  news:
-    provider: TODO
-    per_seed_query: 15
-  report:
-    provider: TODO
-    per_seed_query: 5
-distractors:
-  from_other_claims: true
-  per_claim: 10
+# Works per seed query, by OpenAlex type. Reports are real report-type works (no LLM-written text).
+openalex:
+  article: 25
+  preprint: 10
+  report: 10
+news:
+  provider: cc_news          # vblagoje/cc_news on Hugging Face (2017-2019); NOT downloaded yet
+  per_seed_query: 15
+  domains: [economics, technology]
+# Distractors: every claim's seed results are in the corpus, so other claims' documents
+# act as distractors for each claim.
 chunking:
   target_words: [200, 300]
   overlap_words: 40
