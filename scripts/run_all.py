@@ -20,6 +20,10 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--retrievers", nargs="+")
+    ap.add_argument("--methods", nargs="+", help="subset of query methods (default: all)")
+    ap.add_argument("--reranks", nargs="+", help="subset of none/stance (default: all)")
+    ap.add_argument("--stance-methods", nargs="+",
+                    help="if given, stance reranking only for these methods (saves LLM cost)")
     args = ap.parse_args()
     if args.offline:
         os.environ["CER_OFFLINE"] = "1"
@@ -36,6 +40,12 @@ def main() -> int:
         retrievers["hybrid"] = HybridIndex(bm25, dense, cfg["rrf_k"], cfg["depth"])
 
     for rname, method, rerank in pipeline.matrix(names):
+        if args.methods and method not in args.methods:
+            continue
+        if args.reranks and rerank not in args.reranks:
+            continue
+        if rerank == "stance" and args.stance_methods and method not in args.stance_methods:
+            continue
         name = pipeline.name_for(rname, method, rerank)
         run = pipeline.make_run(claims, retrievers[rname], method, rerank, text.__getitem__,
                                 depth=cfg["depth"], rrf_k=cfg["rrf_k"], rerank_depth=cfg["rerank_depth"])
