@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing provides substantial economic benefits to businesses inside the charging zone.\n\nDocument:\nRoad Pricing, Traffic Congestion and Economic Welfare: A Note. Only recently, the subject of road pricing to reduce traffic congestion gained increasing importance in Europe. This paper uses a standard microeconomic approach to show that road user price charging to avoid traffic congestion is optimal from a society\u2019s point of view as it improves economic efficiency of allocating a scarce resource (road space) by reducing the welfare loss (as being measured by a loss in consumer surplus) for everyone in the society.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document discusses general societal economic efficiency and consumer surplus from road pricing rather than addressing economic benefits to businesses inside the charging zone.\"}"
+}

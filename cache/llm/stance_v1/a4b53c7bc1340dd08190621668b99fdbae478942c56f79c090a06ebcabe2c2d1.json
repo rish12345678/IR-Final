@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing measurably improves air quality inside the charging zone.\n\nDocument:\nThe impact of the congestion charging scheme on air quality in London: part 1. emissions modeling and analysis of air pollution measurements: part 2. analysis of the oxidative potential of particulate matter. This report describes a study aimed at measuring the possible health impacts associated with actions taken to improve air quality (health outcomes research). The investigators used a multifaceted approach to exploring the impact of the congestion charging scheme on air quality, which involved a variety of emissions and exposure modeling techniques, analysis of air monitoring data, and a newly developed assay for the oxidative potential of particulate matter collected on filters at urban backgrounds and roadside monitors.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes the aims and methodology of a study investigating London's congestion charging scheme without reporting any findings on whether air quality improved.\"}"
+}

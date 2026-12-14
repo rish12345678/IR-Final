@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Open-plan offices reduce employee productivity compared with enclosed offices.\n\nDocument:\nThe Effect of Background Music Type on Concentration in Open-Plan Offices: A Pre-Registered Study. This OSF project supports a pre-registered study examining the effect of background music type (no music, instrumental music, and music with lyrics) on concentration during a cognitive task. The research is situated in the context of open-plan office environments, where employees frequently use music to manage focus and productivity. The project contains all materials related to the registered report titled \"The Effect of Background Music Type on Concentration in Open-Plan Offices: A Pre-Registered Study\". It was designed following open science principles to enhance transparency, reproducibility, and credibility.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document describes a pre-registered study on how background music affects concentration in open-plan offices and does not compare productivity between open-plan and enclosed offices.\"}"
+}

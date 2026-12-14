@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Adopting multi-factor authentication substantially reduces an organization's risk of data breaches.\n\nDocument:\nThree Level Password Authentication System. Password authentication remains widely used but vulnerable. Our three-way system enhances security by combining alphanumeric passwords, RGB colour combinations, and image-based passwords. During registration, users go through three levels of authentication to log in to the system or the main page of the website. The system uses HTML, CSS, JavaScript for the front end, and Python with Django for the back end, with MySQL for the database. This multi-factor approach significantly improves security, preventing unauthorized access and data breaches.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.0, \"rationale\": \"The document explicitly agrees with the claim by stating that its multi-factor approach significantly improves security and prevents unauthorized access and data breaches.\"}"
+}

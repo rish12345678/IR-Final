@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Banning smartphones in schools improves students' academic performance.\n\nDocument:\nSchool phone bans improve conduct, not mental health outcomes. New research finds that banning smartphones during the school day may bring modest improvements in student behavior but does little to address underlying mental health or attention concerns. The study, published in the Journal of the American Academy of Child and Adolescent Psychiatry, and in the form of a Letter to the Editor, observes the results of the first year of Brazil's national restriction on smartphones to reduce classroom disruptions among students.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "```json\n{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effects of school smartphone bans on student conduct, mental health, and attention rather than addressing academic performance.\"}\n```"
+}

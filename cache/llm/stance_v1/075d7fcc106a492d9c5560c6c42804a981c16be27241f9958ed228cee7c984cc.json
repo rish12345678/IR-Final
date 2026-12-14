@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing produces lasting reductions in traffic congestion inside the charging zone.\n\nDocument:\nResearch on Congestion Pricing for Traffic Congestion. Study by determining the nature and determining the amounts of the components of a substance from aspect such as economics and traffic engineering,reach the causes and conclusions of the congestion pricing. The article proves that congestion pricing should charge how many fee,can reduce how many volume of traffic,the charge goal use and so on. By every aspect theoretical analysis,aim at explaining that congestion pricing is the practical and feasible method of resolving modern city traffic congestion.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document argues through theoretical analysis that congestion pricing reduces traffic volume and is a practical, feasible method for resolving urban traffic congestion, without introducing limitations or counterarguments.\"}"
+}

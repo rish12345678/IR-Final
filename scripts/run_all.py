@@ -46,6 +46,9 @@ def main() -> int:
             continue
         if rerank == "stance" and args.stance_methods and method not in args.stance_methods:
             continue
+        allowed = cfg.get("stance_methods", {}).get(rname, "all")
+        if rerank == "stance" and allowed != "all" and method not in allowed:
+            continue  # cost scoping, see configs/retrieval.yaml
         name = pipeline.name_for(rname, method, rerank)
         run = pipeline.make_run(claims, retrievers[rname], method, rerank, text.__getitem__,
                                 depth=cfg["depth"], rrf_k=cfg["rrf_k"], rerank_depth=cfg["rerank_depth"])

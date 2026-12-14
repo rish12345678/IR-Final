@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Increases in social media use lead to later increases in adolescent depressive symptoms, rather than depression leading to more social media use.\n\nDocument:\nIncreases in adolescent depression following social media use. Increases in social media use during early adolescence were associated with greater depressive symptoms one year later, according to new research published May 21 in JAMA Network Open. Conversely, depressive symptoms were not associated with later social media use, researchers found.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.05, \"rationale\": \"The document directly agrees with the claim by reporting research where increased social media use predicted later depressive symptoms, while earlier depressive symptoms did not predict later social media use.\"}"
+}

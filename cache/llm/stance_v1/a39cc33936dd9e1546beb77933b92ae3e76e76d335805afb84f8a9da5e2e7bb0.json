@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Ocean acidification has already measurably reduced coral growth on natural reefs.\n\nDocument:\nEffects of ocean acidification and sea-level rise on coral reefs. U.S. Geological Survey (USGS) scientists are developing comprehensive records of historical and modern coral reef growth and calcification rates relative to changing seawater chemistry resulting from increasing atmospheric CO2 from the pre-industrial period to the present. These records will provide the scientific foundation for predicting future impacts of ocean acidification and sea-level rise on coral reef growth. Changes in coral growth rates in response to past changes in seawater pH are being examined by using cores from coral colonies.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes ongoing USGS research into historical and modern coral growth rates without stating any findings that support, limit, or contradict the claim.\"}"
+}

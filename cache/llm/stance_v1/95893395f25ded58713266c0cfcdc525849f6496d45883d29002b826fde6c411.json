@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Banning smartphones in schools improves students' mental wellbeing.\n\nDocument:\nSmartphone Bans, Student Outcomes and Mental Health. The rapid rise in smartphone use among youth has raised concerns about its effects on well-being and learning. Using administrative and survey data with an event-study design, I show that banning smartphones in middle schools has no average effect on education or mental health but masks important gender differences. Bans reduce psychological health care use among girls, lower bullying for both genders, and improve girls\u2019 GPAs and academic track placement, especially among those from disadvantaged backgrounds. These results suggest smartphone bans can be a low-cost policy to improve outcomes, particularly for girls.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"qualifies\", \"score\": 0.5, \"rationale\": \"The document finds no average effect of smartphone bans on students' mental health overall, limiting the observed mental wellbeing improvements specifically to reduced psychological health care use among girls and lower bullying.\"}"
+}

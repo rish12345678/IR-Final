@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Intermittent fasting produces significantly greater weight loss than continuous calorie restriction over 12-month interventions.\n\nDocument:\nHow can intermittent fasting facilitate weight loss?. Intermittent fasting appears to be a potentially effective dietary strategy for weight loss, offering reductions in body weight and BMI. It may provide benefits not only in calorie management but also in enhancing metabolic and behavioral aspects related to eating patterns.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document discusses the general benefits of intermittent fasting for weight loss without addressing continuous calorie restriction or 12-month intervention outcomes.\"}"
+}

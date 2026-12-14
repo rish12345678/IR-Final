@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing produces lasting reductions in traffic congestion inside the charging zone.\n\nDocument:\nResearch on Urban Road Traffic Congestion Charging Based on Sustainable Development. Traffic congestion is a major problem which bothers our urban traffic sustainable development at present. Congestion charging is an effective measure to alleviate urban traffic congestion. The paper first probes into several key issues such as the goal, the pricing, the scope, the method and the redistribution of congestion charging from theoretical angle. Then it introduces congestion charging practice in Singapore and London and draws conclusion and suggestion that traffic congestion charging should take scientific plan, support of public, public transportation development as the premise.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document affirms that congestion charging is an effective measure to alleviate urban traffic congestion without pushing back on the durability of its effects.\"}"
+}

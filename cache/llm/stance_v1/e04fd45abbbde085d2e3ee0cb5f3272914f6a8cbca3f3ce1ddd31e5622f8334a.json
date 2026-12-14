@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Daily vitamin D supplementation reduces the incidence of major cardiovascular events in healthy older adults.\n\nDocument:\nVitamin D Supplementation and Cardiovascular Disease Risk. To the Editor We read with great interest the results of the randomized, double-blind, placebo-controlled trial by Scragg et al.1 The authors reported that monthly vitamin D supplementation (at the dose of 100 000 IU) did not reduce the risk of cardiovascular disease (CVD) events.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"contradicts\", \"score\": 0.75, \"rationale\": \"The document cites trial results showing that vitamin D supplementation did not reduce cardiovascular disease events, pushing back on the claim despite testing a monthly rather than daily dosing schedule.\"}"
+}

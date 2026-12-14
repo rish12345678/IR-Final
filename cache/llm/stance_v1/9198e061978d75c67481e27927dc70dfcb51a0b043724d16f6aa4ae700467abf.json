@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Adopting expansive postures increases people's self-reported feelings of power and confidence.\n\nDocument:\nBody Language: Power Poses That Get Lost in Translation. Several studies have made the connection between body postures and feelings and perceptions of strength and dominance. Open and expansive body language has not only been found to communicate power but also to affect power-related thoughts and feelings and neuroendocrines (cells that release hormones such as testosterone to the blood). Constricted poses, on the other [...]Read More... from Body Language: Power Poses That Get Lost in Translation\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document states that open and expansive body language affects power-related thoughts and feelings, aligning with the claim.\"}"
+}

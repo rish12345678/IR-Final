@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control reduces the supply of rental housing.\n\nDocument:\nRent Control and The Supply of Housing Services: The Brookline Massachusetts Experience. The hypothesis that the short\u2010run and long\u2010run supply of housing services is unaffected by rent control is examined. It has been asserted that total housing services may remain unchanged when tenant supplied services are included and that capital improvements may return to normal after the initial loss in property values. Using data on health code violations and building permits from a town in metropolitan Boston, the analysis concludes that rent control diminishes the total supply of housing services in the short\u2010run and reduces capital expenditures to maintain and improve housing services in the long\u2010run.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.05, \"rationale\": \"The document concludes that rent control diminishes the total supply of housing services in the short run and reduces maintenance and improvement investments in the long run, aligning with the claim.\"}"
+}

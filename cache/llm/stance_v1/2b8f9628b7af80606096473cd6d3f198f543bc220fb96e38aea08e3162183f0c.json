@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Moving employees to a four-day work week without a pay cut increases their productivity.\n\nDocument:\nAnalyzing SCDOT's compressed work week program. During the recent energy crisis, the South Carolina Department of Transportation (SCDOT) introduced the Four-Day Compressed Work Week Program, which offered employees the option of working four ten-hour days per week. The purpose of this study was to determine if the compressed work week impacted morale, productivity, the use of leave, and worker's compensation claims.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes the purpose of a study on a compressed work week program and provides no findings or stance on whether a four-day work week increases productivity.\"}"
+}

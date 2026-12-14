@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing produces lasting reductions in traffic congestion inside the charging zone.\n\nDocument:\nStudy on the Urban Traffic Congestion Pricing. On the basis of analyzing connotation of congestion pricing,analyze the feasibility of congestion pricing,propose that imposing congestion pricing should follow fairness,benefit,apt to be operational and acceptability principle. The paper point out four respects that should be considered while imposing congestion pricing: the basis of laws and regulations of traffic congestion pricing,the concrete implementing scheme of traffic congestion pricing,how to distribute and use the fee of traffic congestion pricing,the public traffic system is whether developed.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only discusses principles and implementation considerations for congestion pricing without addressing whether it produces lasting reductions in traffic congestion.\"}"
+}

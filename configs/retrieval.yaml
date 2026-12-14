@@ -10,3 +10,9 @@ rerank_depth: 30    # stance reranker touches top N only
 rrf_k: 60
 retrievers: [bm25, dense, hybrid]
 primary_retriever: bm25
+# LLM-cost scoping: stance reranking runs for every query method on BM25 (primary), but only for
+# these methods on the supplementary dense and hybrid retrievers. Documented in DECISIONS.md.
+stance_methods:
+  bm25: all
+  dense: [claim, all4]
+  hybrid: [claim, all4]

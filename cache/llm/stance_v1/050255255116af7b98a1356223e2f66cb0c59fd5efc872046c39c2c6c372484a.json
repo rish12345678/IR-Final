@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Moving employees into open-plan offices increases face-to-face collaboration.\n\nDocument:\nDesigning Work: Collaboration Versus Concentration in Open Plan Workspaces?. This paper looks at the design of open-plan offices, particularly in relation to the impact of spatial design on different work-modes. It briefly examines the history of the open plan office, looking at how today\u2019s typical open-plan workplace has evolved. It considers how workplaces can be successfully designed to facilitate the seemingly conflicting requirements of supporting both collaboration and concentration.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.1, \"rationale\": \"The document only describes the scope of a paper on designing open-plan workspaces to balance collaboration and concentration without taking a position on whether open-plan offices increase face-to-face collaboration.\"}"
+}

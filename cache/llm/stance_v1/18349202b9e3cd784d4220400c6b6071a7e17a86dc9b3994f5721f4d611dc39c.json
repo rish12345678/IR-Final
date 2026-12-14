@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Municipal minimum wage increases consistently cause substantial reductions in low-skilled retail and food-service employment.\n\nDocument:\nRESTAURANT PRICES AND THE MINIMUM WAGE. We examine the effect of the minimum wage on restaurant prices. For that purpose, we estimate a price rigidity model by exploiting a unique data set of individual price quotes used to calculate the Consumer Price Index in France. We find a positive and signifi cant impact of the minimum wage on prices. We obtain that the effect of the minimum wage on prices is very protracted. The aggregate impact estimated with our model takes more than a year to fully pass through to retail prices.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the impact of the minimum wage on restaurant prices in France and does not address employment effects or municipal minimum wage increases.\"}"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Large-scale monoculture tree planting in high-latitude boreal and semi-arid regions consistently produces net global cooling.\n\nDocument:\nAfforestation of Pinus tabulaeformis by Planting with Water and Covering Film. In arid and semi-arid area,a series of technology has been emerged for effectively utilizing the limited water resource in order to increase the survival rate of afforestation. Based on the test on afforestion of Pinus tabulaeformis by planting with water and covering film,the results show: the soil relative water content can be 2.38 percent points higher than ck,ground temperature be 0.7\uff5e1.6\u2103 higher than ck,the survival rate be 17 percent points higher than ck,and the growth be 16.5 percent points higher than ck. So it's important to afforest by planting with water and covering film in arid and semi-arid districts.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document focuses on planting techniques to improve tree survival and growth in arid and semi-arid areas rather than whether afforestation produces net global cooling.\"}"
+}

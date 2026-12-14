@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Daily low-dose aspirin reduces the risk of developing and dying from colorectal cancer.\n\nDocument:\nCurrent drug information: Low-dose aspirin can reduce the incidence of and, possibly, treat cancer. Daily aspirin reduces the long-term incidence of some adenocarcinomas, but effects on mortality due to some cancers appear after only a few years, suggesting that it might also reduce growth or metastasis. The investigators established the frequency of distant metastasis in patients who developed cancer during trials of daily aspirin versus control.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document agrees that daily low-dose aspirin reduces the incidence and mortality of some cancers and adenocarcinomas without pushing back on its effect on colorectal cancer.\"}"
+}

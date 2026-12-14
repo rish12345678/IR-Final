@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control lowers rents for tenants living in regulated units.\n\nDocument:\nA Little Pregnant: The Impact of Rent Control in San Francisco. The author uses an interrupted time series analysis to evaluate the housing market effects of moderate rent control in San Francisco. Using data on multifamily-housing construction and rent levels from 1960 to 1991, the analysis shows that rent control did not inhibit the development of new multifamily housing. In fact, the rate of multifamily-housing production has increased more rapidly after the program's initiation. Additionally, the analysis shows that rents for advertised units in San Francisco have significantly risen after the implementation of rent control.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.1, \"rationale\": \"The document examines multifamily housing construction and rents for newly advertised units in San Francisco, without addressing rent levels for tenants currently living in regulated units.\"}"
+}

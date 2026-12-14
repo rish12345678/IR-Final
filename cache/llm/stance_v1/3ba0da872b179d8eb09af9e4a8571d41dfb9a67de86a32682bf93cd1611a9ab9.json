@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Planting cover crops increases the yields of the following cash crop.\n\nDocument:\nDo Cover Crops Pay? Net Returns to Corn/Soybean Farmers in Iowa. COVER CROPS, which are planted on approximately 700,000 of Iowa\u2019s 30 million acres of farmland, have been found to have varying net returns based on several factors\u2014 cover c rop species, planting technique, termination method, tillage practices, following cash crop, and the farmer\u2019s years of experience with cover crops.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document discusses factors affecting the economic net returns of cover crops rather than whether they increase the yields of the following cash crop.\"}"
+}

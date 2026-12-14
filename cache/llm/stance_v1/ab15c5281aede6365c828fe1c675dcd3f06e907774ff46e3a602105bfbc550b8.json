@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Adopting AI code generation assistants uniformly reduces software defect rates and accelerates end-to-end pull request merge times.\n\nDocument:\nComparative Analysis of AI Coding Assistants for Software Development. This paper presents a comparative analysis of AI coding assistants including ChatGPT, GitHub Copilot, Gemini Advanced, and Claude. The study evaluates the tools using programming tasks related to code generation, debugging, security, front-end development, and software engineering workflows. The evaluation compares performance based on code accuracy, explanation quality, response speed, security awareness, and usability. The findings highlight the strengths and limitations of modern AI coding assistants across different software development scenarios.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.05, \"rationale\": \"The document only describes the scope of a comparative evaluation of AI coding assistants on benchmark tasks and does not provide findings on software defect rates or pull request merge times.\"}"
+}

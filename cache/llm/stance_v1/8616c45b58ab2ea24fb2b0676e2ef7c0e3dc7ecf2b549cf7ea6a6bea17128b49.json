@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing produces lasting reductions in traffic congestion inside the charging zone.\n\nDocument:\nCentral London congestion returns to pre-charging levels. New data from Transport for London indicates that, whilst traffic volumes in both the original charging zone and the newer western extension have fallen, congestion is as bad as ever. This article discusses a report which provides the first data on the impact of the western extension, where the congestion charging scheme began operation in February 2007. It also suggests that the removal of effective road network capacity due to the re-allocation of a proportion of the effective road space may be one reason why the congestion problem continues.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"contradicts\", \"score\": 0.9, \"rationale\": \"The document directly refutes the claim by reporting that congestion in Central London's charging zone has returned to pre-charging levels despite lower traffic volumes.\"}"
+}

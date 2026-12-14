@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control reduces the supply of rental housing.\n\nDocument:\nHousing Vouchers and the Price of Rental Housing. We estimate the effect of increasing the supply of housing vouchers on rents using a panel of housing units in the American Housing Survey. We do not find that an increase in vouchers affected the overall price of rental housing but do estimate differences in effects based on an individual unit's rent before the voucher expansion. Our results are consistent with voucher recipients renting more expensive units after receiving the subsidy. We also find that the largest price increases were for units near the maximum allowable voucher rent in cities with an inelastic housing supply. (JEL H23, I38, R31, R38)\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effect of housing vouchers on rental prices and does not discuss rent control or its impact on housing supply.\"}"
+}

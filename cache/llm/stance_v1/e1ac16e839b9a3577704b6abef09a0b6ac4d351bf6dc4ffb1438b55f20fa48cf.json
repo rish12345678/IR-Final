@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Spending more than three hours a day on social media increases teenagers' risk of depression and anxiety.\n\nDocument:\nSocial media usage and adolescents\u2019 mental health in the EU. In 2022, 96% of 15-year-olds in the EU used social media daily, with 37% spending over three hours per day on these platforms. Results from a representative sample of over 40, 000 adolescents from four EU countries show that excessive social media usage is associated with negative mental health outcomes, including depression and anxiety. Policy interventions and future research should consider both the intensity of social media use and specific vulnerabilities of different demographic groups, especially young females. Gender-sensitive and context-specific policies are essential to address disparities and challenges across Member States.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document agrees that excessive social media usage among adolescents is linked to depression and anxiety, while adding nuance about considering usage intensity and demographic vulnerabilities.\"}"
+}

@@ -1,8 +1,10 @@
 """Regenerate every report table from scratch (A3, AGENTS.md section 8).
 
 Usage: python scripts/reproduce_all.py [--offline] [--rebuild-corpus]
-Steps run in order; the script exits non-zero if any fails. Until the corpus and
-adjudicated annotations exist, step 2 fails by design.
+Steps run in order; the script exits non-zero if any fails. --offline reads LLM caches only
+(the cache is committed), so no API key or credits are needed.
+
+Labels are LLM-judge labels (data/llm_labels); there is no human annotation (see DECISIONS.md).
 """
 import argparse
 import os
@@ -24,7 +26,7 @@ def sh(script: str, *extra: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--offline", action="store_true", help="LLM cache read-only")
-    ap.add_argument("--rebuild-corpus", action="store_true")
+    ap.add_argument("--rebuild-corpus", action="store_true", help="re-chunk and re-freeze corpus.jsonl")
     args = ap.parse_args()
     if args.offline:
         os.environ["CER_OFFLINE"] = "1"
@@ -47,11 +49,14 @@ def main() -> int:
             return 1
 
     steps = [("3. indexes", ["build_index.py"]),
-             ("4-5. queries and runs", ["run_all.py"] + (["--offline"] if args.offline else [])),
-             ("6. qrels", ["build_qrels.py"]),
-             ("7-8. evaluation and tables", ["evaluate.py"])]
+             ("4-5. counter-queries and runs", ["run_all.py"]),
+             ("6. qrels from LLM-judge labels", ["build_qrels.py"]),
+             ("7-8. metrics, strata, significance, trap rate, tables", ["evaluate.py"]),
+             ("9. judge reliability (kappa)", ["judge_reliability.py"]),
+             ("10. A2 blind summaries and scoring", ["make_a2.py", "--system", "auto", "--score", "--analyze"]),
+             ("11. error analysis", ["error_analysis.py", "--system", "auto", "--render"])]
     for label, cmd in steps:
-        print(label)
+        print(label, flush=True)
         if sh(*cmd):
             print(f"FAILED: {label}", file=sys.stderr)
             return 1

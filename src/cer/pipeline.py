@@ -4,6 +4,7 @@ A retriever is any object with search(query, k) -> [(docid, score)].
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from typing import Callable
 
 from cer.fusion.rrf import rrf
@@ -48,15 +49,16 @@ def first_stage(retriever, queries: list[str], depth: int = 100, rrf_k: int = 60
 def make_run(claims: list[dict], retriever, method: str, rerank: str,
              doc_text: Callable[[str], str], get_queries=generate,
              scorer=stance.score_doc, depth: int = 100, rrf_k: int = 60,
-             rerank_depth: int = 30) -> Run:
-    run: Run = {}
-    for c in claims:
+             rerank_depth: int = 30, claim_workers: int = 3) -> Run:
+    def one(c: dict) -> tuple[str, list[str]]:
         ranking = first_stage(retriever, subqueries(method, c["id"], c["claim"], get_queries),
                               depth, rrf_k)
         if rerank == "stance":
             ranking = stance.rerank(c["claim"], ranking, doc_text, scorer, rerank_depth)
-        run[c["id"]] = ranking
-    return run
+        return c["id"], ranking
+
+    with ThreadPoolExecutor(claim_workers if rerank == "stance" else 1) as ex:
+        return dict(ex.map(one, claims))
 
 
 def name_for(retriever: str, method: str, rerank: str) -> str:

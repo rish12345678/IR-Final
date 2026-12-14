@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Unconditional cash transfers reduce recipients' employment and earnings.\n\nDocument:\nThe Employment Effects of Generous and Unconditional Cash Support. While unconditional cash transfers have been studied extensively in developingcountries, little is known about their effects in a wealthier context. Through arandomized controlled trial, we study the employment effects of a generous andunconditional transfer targeting low-income families in Spain. Two years into theprogram, subjects assigned to treatment are 20 percent less likely to work thansubjects assigned to a control group. Assignment to an activation plan does notattenuate adverse effects; a more lenient transfer withdrawal rate does. It appearsthat effects are driven by subjects with children, suggesting substitution of labourfor care tasks.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document reports that recipients of a generous unconditional cash transfer in Spain were 20 percent less likely to work after two years, supporting the claim that such transfers reduce employment.\"}"
+}

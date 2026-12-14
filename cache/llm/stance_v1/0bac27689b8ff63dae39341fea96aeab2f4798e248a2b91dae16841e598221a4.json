@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control raises rents in the uncontrolled part of the housing market.\n\nDocument:\nPrice Effects of Rent Control on Controlled and Uncontrolled Rental Housing in Toronto: A Hedonic Index Approach. This paper examines the price effects of rent controls with exemptions on rent controlled and non-rent controlled housing in Toronto. A model of rent determination in the controlled and uncontrolled markets is presented. The paper then applies a hedonic pricing technique to develop indices of the uncontrolled rent relative to the controlled rent for standardized sets of housing characteristics. Approximately one-half of the difference in observed rents is attributable to quality differences between markets and one-half to the effect of rent controls.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The abstract only decomposes the observed rent gap between controlled and uncontrolled units into quality differences and rent control effects without stating whether rent control raises rents in the uncontrolled market.\"}"
+}

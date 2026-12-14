@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control reduces the supply of rental housing.\n\nDocument:\nThe Effect of Rent Control on the Price of Rental Housing: An Hedonic Approach. It is widely believed that rent control leads to a decline in the quality of rental housing. This study examines the effect of rent control on the quality of rental housing in New York City. Quality change is linked to the suppression of rent below ...\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effect of rent control on the price and quality of rental housing rather than its supply.\"}"
+}

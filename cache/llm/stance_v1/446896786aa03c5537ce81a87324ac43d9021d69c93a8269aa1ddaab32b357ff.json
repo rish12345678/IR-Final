@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Moving employees to a four-day work week without a pay cut increases their productivity.\n\nDocument:\nProductivity and the four-day work week. Australia faces declining productivity growth, which risks affecting national prosperity. This article considers whether adopting a four-day work week in Australian labour law could boost labour productivity. It argues that the four-day work week should be seriously pursued by policy-makers, employers, employees and unions.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document advocates for seriously pursuing a four-day work week in response to declining productivity growth, aligning with the claim without pushing back on it.\"}"
+}

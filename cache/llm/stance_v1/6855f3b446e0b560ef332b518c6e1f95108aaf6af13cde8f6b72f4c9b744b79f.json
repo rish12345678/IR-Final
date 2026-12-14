@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Multi-strain probiotic formulations consistently reduce depressive symptoms more than single-strain probiotics.\n\nDocument:\nA promising psychobiotic signal in depressive symptoms: strain specificity and the muco-microbiotic interface. Dear Editor, D\u2019Urso et al. recently reported a randomized, double-blind pilot study evaluating a multi-strain probiotic formulation added to L-theanine and Eschscholzia californica in adults with mild-to-moderate depressive symptoms.1 Psychobiotics are microorganisms with potential mental-health effects through the microbiota-gut-brain axis.2 We propose the muco-microbiotic (MuMi) framework as a way to formulate testable questions about psychobiotic action, rather than as an explanation already demonstrated by this trial. [...]\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The provided excerpt only introduces a conceptual framework for studying a multi-strain probiotic pilot trial with herbal adjuncts and does not compare multi-strain formulations to single-strain probiotics.\"}"
+}

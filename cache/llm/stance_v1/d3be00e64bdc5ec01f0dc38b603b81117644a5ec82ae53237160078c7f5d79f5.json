@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control lowers rents for tenants living in regulated units.\n\nDocument:\nThe Impact of New Housing Supply on the Distribution of Rents. I estimate the impact of new housing supply on the local rent distribution, exploiting delays in housing completions caused by weather shocks. A 1% increase in new supply (i) lowers average rents by 0.19%, (ii) effectively reduces rents of lower-quality units, and (iii) disproportionately increases the number of second-hand units available for rent. Moreover, the impact on rents is equally strong in high-demand markets. Employing a quantitative model, I explain these results by second-hand supply: New supply triggers moving chains that free up units in all market segments. The estimate translates into a short-run demand price elasticity of \u22120.025.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effects of new housing supply on local rent distributions and does not mention rent control or regulated units.\"}"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Daily creatine supplementation reliably improves memory performance in adults over age 60.\n\nDocument:\nThe Potential and Challenges of Creatine Supplementation for Cognition/Memory in Older Adults. EBSCO, Medline, BioMed central, and Science Direct. Inclusion criteria specified peer-reviewed studies investigating creatine metabolism and/or creatine supplementation, and assessing cognition, and memory in old adults, and published between January, 2000 to September, 2022. Each author searched for articles separately based on the descriptors \"creatine supplementation\", \"old people\", \"elderly\", and \"aging\". After removing duplicate articles and abstracts that did not meet the inclusion criteria, only common articles selected by the authors were adopted.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes the title and literature search methodology of a review without reporting any findings or conclusions about whether creatine improves memory.\"}"
+}

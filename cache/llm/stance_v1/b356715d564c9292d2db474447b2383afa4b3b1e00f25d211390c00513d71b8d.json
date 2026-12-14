@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Daily low-dose aspirin reduces the risk of developing and dying from colorectal cancer.\n\nDocument:\nAspirin and colorectal cancer?. This paper evaluates aspirin in the reduction of colorectal cancer risk against the nine causality criteria suggested by Bradford-Hill in 1965. Although some questions remain, the evidence is suggestive of a reduction by perhaps 20-30%. Aspirin could make important contributions to public health programmes given that it reduces cardiovascular disease risk and is relatively safe. It is appropriate for bodies such as the World Health Organisation and national governments to begin to consider the future use of aspirin for the reduction of two major sources of death and disability.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.15, \"rationale\": \"While noting that some questions remain, the document ultimately supports the claim by stating that the evidence suggests a 20-30% reduction in colorectal cancer risk and advocating for public health consideration of aspirin.\"}"
+}

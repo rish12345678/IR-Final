@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Congestion pricing measurably improves air quality inside the charging zone.\n\nDocument:\nThe Impact Of Road Pricing And Wind Fields On Vehicular Air Pollution. In spite of government efforts, air pollution from motor vehicle traffic is a major problem in the Tokyo metropolitan area. The proposed Tokyo Action Plan declared a traffic demand management scheme in order to reduce traffic congestion and improve air quality. Such policies involve road pricing that would directly reduce the total of vehicle emissions, but the net effect within a local area must depend on the wind fields. In this paper, the impact of vehicular road pricing and wind fields on vehicular air pollution was examined using the Road-Environmental Model.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"qualifies\", \"score\": 0.45, \"rationale\": \"The document states that while road pricing directly reduces total vehicle emissions, its net effect on air quality within a local area depends on wind fields.\"}"
+}

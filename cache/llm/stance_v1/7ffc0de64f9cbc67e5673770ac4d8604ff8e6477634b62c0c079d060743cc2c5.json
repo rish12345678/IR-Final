@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Regular aerobic exercise produces a moderate reduction in depressive symptoms in adults with major depression.\n\nDocument:\nBikram Yoga and Aerobic Exercise for the Treatment of Major Depression. The primary goal of this project was to examine the antidepressant effects of yoga as an alternative treatment for depression as compared to no treatment and aerobic exercise. The secondary goal of this project was to examine relevant physiological (i.e., heart rate, blood pressure, cortisol levels) and psychological variables (i.e., perceived hassles, rumination, mindfulness) that may underlie the antidepressant effects of Bikram yoga and aerobic exercise.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes the goals of a proposed or ongoing study comparing Bikram yoga and aerobic exercise for major depression without reporting any findings regarding the effect of aerobic exercise on depressive symptoms.\"}"
+}

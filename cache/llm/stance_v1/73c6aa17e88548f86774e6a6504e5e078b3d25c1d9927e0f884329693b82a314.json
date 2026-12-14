@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nDocument:\nImpact of Remote Work on Innovation in Technology Firms. This paper examines how remote work arrangements influence innovation in technology firms. Data from 150 IT companies in North America, Europe, and India show that flexible remote work boosts creative output but requires effective collaboration tools and strong knowledge-sharing culture. Strategies to balance remote work and innovation are provided.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"qualifies\", \"score\": 0.45, \"rationale\": \"The document agrees that flexible remote work boosts creative output, but limits the claim by noting that this depends on effective collaboration tools, a strong knowledge-sharing culture, and balancing remote work with innovation rather than endorsing unconditional fully remote transitions.\"}"
+}

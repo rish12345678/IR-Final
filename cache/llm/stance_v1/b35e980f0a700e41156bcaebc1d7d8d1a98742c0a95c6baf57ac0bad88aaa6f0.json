@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Transitioning software engineering and knowledge-work teams to fully remote work increases individual output and long-term innovation.\n\nDocument:\nThe Influence of Remote Work Technology On Employee Productivity During The Post-Pandemic Era. This study investigates the perceptions and implications of remote work technology on employee performance. The aim is to comprehensively understand the nuanced landscape of remote work, exploring its effects on employee productivity, well-being, and preferences. The effect of remote work technologies on productivity in the aftermath of a pandemic is investigated in this descriptive study. Utilizing a quantitative research design, the study employs secondary data from Kaggle's dataset, \"The Impacts of Working Remotely and in an Office.\"\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes the aim and methodology of a study on remote work technology without reporting any findings or taking a position on whether fully remote work increases output or innovation.\"}"
+}

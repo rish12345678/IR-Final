@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: High consumption of ultra-processed foods substantially increases the risk of early death.\n\nDocument:\nDiet and breast cancer. Diet plays an important role in shaping breast cancer risk. Dietary factors may be protective or increase the risk and have long-term effects. There is no ideal diet that will prevent breast cancer; however, evidence suggests that eating plenty of fruit and vegetables (especially non-starchy vegetables and foods rich in carotenoids), whole grains, and fibre may lower risk. Whilst eating a high level of processed meat, ultra-processed foods, and saturated or trans fats may increase risk. Dairy foods rich in calcium, higher soy consumption, and adequate micronutrient status may also have modest protective effects. Overall, healthy dietary patterns such as the Mediterranean or plant-based diet are linked with a lower risk of breast cancer.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document discusses how ultra-processed foods may increase the risk of breast cancer rather than addressing the risk of early death.\"}"
+}

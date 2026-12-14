@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Microplastics accumulate in human organs, including the brain, at high and rising concentrations.\n\nDocument:\nMicroplastics and Nanoplastics in the Brain and Central Nervous System: A Translational Systematic Review of CNS Entry, Accumulation, Blood-Brain Barrier Translocation, and Neurological Effects. This project will systematically review and translationally integrate evidence on the entry, accumulation, barrier translocation or disruption, neurological effects, and neurotoxic mechanisms of microplastics and nanoplastics in the brain and central nervous system. Human, mammalian in vivo, ex vivo, and in vitro evidence will remain separate throughout selection, extraction, appraisal, and synthesis.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes a planned systematic review protocol and presents no findings or position regarding whether microplastics accumulate at high and rising concentrations.\"}"
+}

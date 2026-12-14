@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control lowers rents for tenants living in regulated units.\n\nDocument:\nHousing Supply Dynamics under Rent Control: What Can Evictions Tell Us?. Measuring how rent-controlled landlords change their housing supply in response to rent increases is difficult, because new construction is automatically exempt. This paper explores evictions as a barometer for landlords' willingness to return their units to market when prices increase using San Francisco data. I find no evidence that controlled landlords turnover existing tenants to return their units to market, and some evidence they instead withdraw individual units. I also look at other ways of exiting controls, and find that small landlords are 54 percent more likely to first apply to condo-convert when condo prices rise 5.4 percent.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines landlords' supply responses to rent control via evictions and condo conversions, without addressing whether rent control lowers rents for tenants in regulated units.\"}"
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Consumer purchase tax credits for electric vehicles are a cost-effective mechanism for reducing net vehicular carbon emissions.\n\nDocument:\nAssessing the Impact and Cost-Effectiveness of Electric Vehicle Subsidy in India. The paper assesses the potential impact of the national electric vehicle (EV) subsidy scheme and the cost-effectiveness of the allocation of the subsidy for different vehicular segments in reducing carbon dioxide equivalent emissions. The results show that even though the impacts are positive, most of the allocated subsidy is spent on switching the most-efficient mode into electric.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"qualifies\", \"score\": 0.6, \"rationale\": \"The document acknowledges positive emission impacts from EV subsidies but limits the claim of cost-effectiveness by noting that most of the subsidy goes toward electrifying already efficient vehicle modes.\"}"
+}

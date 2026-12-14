@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control lowers rents for tenants living in regulated units.\n\nDocument:\nRent Control: The Maximum Rent Date Method. Three main methods of fixing maximum rents have been employed in various parts of the world: the fair rents system, under which some attempt is made to fix rents for individual buildings or dwelling units on a basis of fairness to the landlord and the tenant; 1 the percentage method, whereby rents are fixed on an over-all basis at a percentage of the value of the property; 2 and the maximum rent date or freeze method. It is the purpose of this article to examine some of the problems arising in the application of the latter system of rent control.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document only describes three methods for setting maximum rents and introduces an examination of application issues without addressing whether rent control lowers rents for tenants.\"}"
+}

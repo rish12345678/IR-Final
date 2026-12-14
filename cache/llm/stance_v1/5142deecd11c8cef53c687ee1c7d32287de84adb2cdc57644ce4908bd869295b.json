@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Moving employees to a four-day work week without a pay cut increases their productivity.\n\nDocument:\nFOUR-DAY WORK WEEK HAS ADVANTAGES. THE FOUR-DAY WORK WEEK WAS INSTITUTED IN THE DENTON STREET DEPARTMENT IN MAY, 1972. WORK SCHEDULES WERE ALTERED SO THAT TWO CREWS WORKED MONDAYS THROUGH THURSDAYS AND A THIRD CREW WAS ON THE JOB TUESDAYS THROUGH FRIDAYS, ALLOWING THE DEPARTMENT TO CONTINUE ON A FIVE-DAY SERVICE WEEK. THE WORK DAY WAS INCREASED FROM 8 TO 10 HOURS AND, IN ADDITION, THE LUNCH HOUR WAS REDUCED FROM ONE HOUR TO 30 MINUTES. THREE MAJOR BENEFITS WERE REALIZED: HIGHER EMPLOYEE MORALE, INCREASED EFFICIENCY AND PRODUCTIVITY, AND A REDUCTION IN ABSENTEEISM.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document reports that moving the Denton Street Department to a four-day work week resulted in increased efficiency and productivity without pushing back on the claim.\"}"
+}

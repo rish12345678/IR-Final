@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Planting cover crops increases the yields of the following cash crop.\n\nDocument:\nOn-Farm Cover Crop Trials. Cover crops can benefit farmers by aiding in erosion control, increasing organic matter in the soil, and reducing nitrate losses into the surface waters. Cover crops also have been promoted to alleviate soil compaction and improve soil drainage. Legume cover crops can supply nitrogen to the following crop. Cover crops are an important practice in meeting Iowa\u2019s nutrient reduction strategy goals. However, some research has indicated that planting corn following a rye cover crop can result in corn grain yield losses, especially if the cover crop is not killed at least two weeks prior to planting the corn.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"qualifies\", \"score\": 0.65, \"rationale\": \"While the document notes several soil and nutrient benefits of cover crops, it cautions that planting corn after a rye cover crop can result in yield losses, particularly if not terminated early enough.\"}"
+}

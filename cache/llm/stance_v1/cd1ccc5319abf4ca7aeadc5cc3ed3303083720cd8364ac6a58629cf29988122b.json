@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control raises rents in the uncontrolled part of the housing market.\n\nDocument:\nRent Control, Mismatch Costs And Search Efficiency. In the discursive literature on rent control, it has been argued that rent controls cause the rental housing market to become \"tighter\" -- the vacancy rate falls, search costs rise, and tenants become less well-matched with housing units-but at the same time restrict landlords\u2019 ability to exploit their market power in setting rents. Such phenomena are excluded by assumption in competitive models of the renting housing market. This paper applies a monopolistically competitive model of the rental housing market developed by Igarashi to explore these events. In the model, moderate rent controls are welfare-improving, but severe controls are harmful.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document discusses search costs, mismatch, and welfare effects of rent control in a monopolistically competitive market, without addressing rents in an uncontrolled sector.\"}"
+}

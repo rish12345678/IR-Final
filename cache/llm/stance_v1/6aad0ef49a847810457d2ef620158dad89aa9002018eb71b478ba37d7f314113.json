@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Rent control reduces the supply of rental housing.\n\nDocument:\nRent Control and Public Housing. Rent control is a snare and a delusion for those who think it will actually help the poor. It reduces the supply of rental housing from the level that would otherwise have obtained, and the poor get the short end of the stick whenever there is a shortage of anything. Housing is no exception to this general rule. Nor is public housing a solution to the needs of the poor. Instead, it boomerangs on this sector of the population. The free enterprise system, with neither of these policies, is the last best option for the poverty stricken.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.0, \"rationale\": \"The document explicitly agrees with the claim by stating that rent control reduces the supply of rental housing.\"}"
+}
