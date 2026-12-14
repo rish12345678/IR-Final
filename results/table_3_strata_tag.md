@@ -1,0 +1,22 @@
+| tag | run | ndcg@10 | map | recall@20 | trap@10 | relevant@10 | judged@10 | n |
+|---|---|---|---|---|---|---|---|---|
+| direct | bm25__all4__rrf__none | 0.3935 | 0.4028 | 0.5085 | 0.2346 | 0.4269 | 1.0000 | 26 |
+| nuance | bm25__all4__rrf__none | 0.3530 | 0.3974 | 0.5282 | 0.3870 | 0.3522 | 1.0000 | 23 |
+| direct | bm25__all4__rrf__stance | 0.7528 | 0.6319 | 0.6088 | 0.0654 | 0.6538 | 1.0000 | 26 |
+| nuance | bm25__all4__rrf__stance | 0.7761 | 0.6748 | 0.6516 | 0.0739 | 0.6652 | 1.0000 | 23 |
+| direct | bm25__claim__none__none | 0.3091 | 0.3184 | 0.4212 | 0.2346 | 0.3423 | 1.0000 | 26 |
+| nuance | bm25__claim__none__none | 0.3105 | 0.3424 | 0.4411 | 0.3000 | 0.3478 | 1.0000 | 23 |
+| direct | bm25__claim__none__stance | 0.6820 | 0.5393 | 0.5195 | 0.0538 | 0.5962 | 1.0000 | 26 |
+| nuance | bm25__claim__none__stance | 0.6522 | 0.5655 | 0.5289 | 0.0565 | 0.5696 | 1.0000 | 23 |
+| direct | bm25__negation__none__none | 0.2989 | 0.3188 | 0.4151 | 0.2615 | 0.3308 | 1.0000 | 26 |
+| nuance | bm25__negation__none__none | 0.3009 | 0.3398 | 0.4556 | 0.3000 | 0.3348 | 1.0000 | 23 |
+| direct | bm25__negation__none__stance | 0.6888 | 0.5428 | 0.5269 | 0.0500 | 0.6038 | 1.0000 | 26 |
+| nuance | bm25__negation__none__stance | 0.6494 | 0.5634 | 0.5264 | 0.0565 | 0.5826 | 1.0000 | 23 |
+| direct | bm25__style_alt_explanation__rrf__none | 0.3437 | 0.3269 | 0.4425 | 0.1923 | 0.3577 | 1.0000 | 26 |
+| nuance | bm25__style_alt_explanation__rrf__none | 0.4048 | 0.3713 | 0.4785 | 0.3087 | 0.3783 | 1.0000 | 23 |
+| direct | bm25__style_boundary__rrf__none | 0.4059 | 0.3733 | 0.4613 | 0.2308 | 0.3962 | 1.0000 | 26 |
+| nuance | bm25__style_boundary__rrf__none | 0.4014 | 0.3745 | 0.5111 | 0.3087 | 0.4043 | 1.0000 | 23 |
+| direct | bm25__style_failed_replication__rrf__none | 0.3422 | 0.3412 | 0.4390 | 0.2308 | 0.3731 | 1.0000 | 26 |
+| nuance | bm25__style_failed_replication__rrf__none | 0.3318 | 0.3683 | 0.4781 | 0.3652 | 0.3391 | 1.0000 | 23 |
+| direct | bm25__style_negation__rrf__none | 0.4050 | 0.3968 | 0.4946 | 0.2462 | 0.4269 | 1.0000 | 26 |
+| nuance | bm25__style_negation__rrf__none | 0.3274 | 0.3445 | 0.4883 | 0.3478 | 0.3609 | 1.0000 | 23 |

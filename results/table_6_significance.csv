@@ -1,0 +1,15 @@
+system,versus,metric,mean_diff,p,n
+bm25__all4__rrf__none,bm25__claim__none__none,ndcg@10,0.0646894443856756,0.0066993300669933005,49
+bm25__all4__rrf__none,bm25__claim__none__none,map,0.07060741785669063,0.00019998000199980003,49
+bm25__all4__rrf__none,bm25__negation__none__none,ndcg@10,0.07464733414186543,0.0023997600239976003,49
+bm25__all4__rrf__none,bm25__negation__none__none,map,0.07156287647854319,0.00029997000299970003,49
+bm25__all4__rrf__stance,bm25__claim__none__none,ndcg@10,0.4539480075505028,9.999000099990002e-05,49
+bm25__all4__rrf__stance,bm25__claim__none__none,map,0.3223646455964963,9.999000099990002e-05,49
+bm25__all4__rrf__stance,bm25__negation__none__none,ndcg@10,0.46390589730669257,9.999000099990002e-05,49
+bm25__all4__rrf__stance,bm25__negation__none__none,map,0.32332010421834884,9.999000099990002e-05,49
+bm25__all4__rrf__stance,bm25__all4__rrf__none,ndcg@10,0.38925856316482715,9.999000099990002e-05,49
+bm25__all4__rrf__stance,bm25__all4__rrf__none,map,0.2517572277398057,9.999000099990002e-05,49
+bm25__claim__none__stance,bm25__claim__none__none,ndcg@10,0.35823699109524637,9.999000099990002e-05,49
+bm25__claim__none__stance,bm25__claim__none__none,map,0.22196314928393776,9.999000099990002e-05,49
+bm25__negation__none__stance,bm25__negation__none__none,ndcg@10,0.37049368626590107,9.999000099990002e-05,49
+bm25__negation__none__stance,bm25__negation__none__none,map,0.22376818755224026,9.999000099990002e-05,49

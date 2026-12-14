@@ -1,0 +1,26 @@
+| run | ndcg@10 | map | recall@20 | trap@10 | relevant@10 | judged@10 |
+|---|---|---|---|---|---|---|
+| bm25__all4__rrf__none | 0.3745 | 0.4003 | 0.5177 | 0.3061 | 0.3918 | 1.0000 |
+| bm25__all4__rrf__stance | 0.7637 | 0.6520 | 0.6289 | 0.0694 | 0.6592 | 1.0000 |
+| bm25__claim__none__none | 0.3098 | 0.3296 | 0.4305 | 0.2653 | 0.3449 | 1.0000 |
+| bm25__claim__none__stance | 0.6680 | 0.5516 | 0.5239 | 0.0551 | 0.5837 | 1.0000 |
+| bm25__negation__none__none | 0.2998 | 0.3287 | 0.4341 | 0.2796 | 0.3327 | 1.0000 |
+| bm25__negation__none__stance | 0.6703 | 0.5525 | 0.5266 | 0.0531 | 0.5939 | 1.0000 |
+| bm25__style_alt_explanation__rrf__none | 0.3724 | 0.3478 | 0.4594 | 0.2469 | 0.3673 | 1.0000 |
+| bm25__style_boundary__rrf__none | 0.4038 | 0.3739 | 0.4847 | 0.2673 | 0.4000 | 1.0000 |
+| bm25__style_failed_replication__rrf__none | 0.3373 | 0.3539 | 0.4574 | 0.2939 | 0.3571 | 1.0000 |
+| bm25__style_negation__rrf__none | 0.3686 | 0.3722 | 0.4916 | 0.2939 | 0.3959 | 1.0000 |
+| dense__all4__rrf__none | 0.3667 | 0.3640 | 0.5070 | 0.2653 | 0.3980 | 1.0000 |
+| dense__claim__none__none | 0.2967 | 0.3038 | 0.4268 | 0.3245 | 0.3184 | 1.0000 |
+| dense__negation__none__none | 0.3202 | 0.3269 | 0.4528 | 0.3143 | 0.3469 | 1.0000 |
+| dense__style_alt_explanation__rrf__none | 0.3586 | 0.3379 | 0.4803 | 0.2837 | 0.3776 | 1.0000 |
+| dense__style_boundary__rrf__none | 0.3488 | 0.3487 | 0.4851 | 0.2490 | 0.3878 | 1.0000 |
+| dense__style_failed_replication__rrf__none | 0.3705 | 0.3528 | 0.4875 | 0.2571 | 0.3878 | 1.0000 |
+| dense__style_negation__rrf__none | 0.3424 | 0.3438 | 0.4512 | 0.2796 | 0.3776 | 1.0000 |
+| hybrid__all4__rrf__none | 0.3883 | 0.4253 | 0.5570 | 0.3000 | 0.4102 | 1.0000 |
+| hybrid__claim__none__none | 0.3195 | 0.3592 | 0.4726 | 0.3184 | 0.3571 | 1.0000 |
+| hybrid__negation__none__none | 0.3388 | 0.3704 | 0.4752 | 0.3061 | 0.3755 | 1.0000 |
+| hybrid__style_alt_explanation__rrf__none | 0.3922 | 0.3873 | 0.5057 | 0.3000 | 0.3939 | 1.0000 |
+| hybrid__style_boundary__rrf__none | 0.3899 | 0.4022 | 0.5288 | 0.2898 | 0.4061 | 1.0000 |
+| hybrid__style_failed_replication__rrf__none | 0.3821 | 0.4011 | 0.5165 | 0.2939 | 0.4061 | 1.0000 |
+| hybrid__style_negation__rrf__none | 0.3664 | 0.4027 | 0.5070 | 0.3000 | 0.4000 | 1.0000 |

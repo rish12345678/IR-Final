@@ -1,0 +1,26 @@
+| run | ndcg@10_alt_gains |
+|---|---|
+| bm25__all4__rrf__none | 0.4509 |
+| bm25__all4__rrf__stance | 0.7974 |
+| bm25__claim__none__none | 0.3904 |
+| bm25__claim__none__stance | 0.7109 |
+| bm25__negation__none__none | 0.3750 |
+| bm25__negation__none__stance | 0.7161 |
+| bm25__style_alt_explanation__rrf__none | 0.4294 |
+| bm25__style_boundary__rrf__none | 0.4604 |
+| bm25__style_failed_replication__rrf__none | 0.4114 |
+| bm25__style_negation__rrf__none | 0.4466 |
+| dense__all4__rrf__none | 0.4287 |
+| dense__claim__none__none | 0.3496 |
+| dense__negation__none__none | 0.3797 |
+| dense__style_alt_explanation__rrf__none | 0.4190 |
+| dense__style_boundary__rrf__none | 0.4200 |
+| dense__style_failed_replication__rrf__none | 0.4277 |
+| dense__style_negation__rrf__none | 0.4061 |
+| hybrid__all4__rrf__none | 0.4556 |
+| hybrid__claim__none__none | 0.3936 |
+| hybrid__negation__none__none | 0.4080 |
+| hybrid__style_alt_explanation__rrf__none | 0.4468 |
+| hybrid__style_boundary__rrf__none | 0.4542 |
+| hybrid__style_failed_replication__rrf__none | 0.4544 |
+| hybrid__style_negation__rrf__none | 0.4387 |
