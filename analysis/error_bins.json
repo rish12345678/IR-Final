@@ -1,0 +1,122 @@
+{
+  "H01|oa_W4402720559": {
+    "bin": "Reranker fooled by hedged support",
+    "note": "Review praising IF; reranker took 'viable alternative' as a qualification, judge saw support."
+  },
+  "S08|oa_W7167247279#p0": {
+    "bin": "Reranker fooled by hedged support",
+    "note": "Evidence synthesis confirming detection in tissue; reranker read missing accumulation data as a limit."
+  },
+  "E13|oa_W2184533464": {
+    "bin": "Reranker fooled by hedged support",
+    "note": "Study confirms the claimed effect; reranker read 'effect declines over time' as a qualification."
+  },
+  "H01|oa_W3016060685": {
+    "bin": "Reranker fooled by hedged support",
+    "note": "Review noting 'limited studies' comparing methods; hedging read as qualification. 2-vs-1 boundary case."
+  },
+  "H09|oa_W4412930073": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "RCT framed around dietary guidelines; the UPF caveat is not in the opening sentences, so no counter-query matched."
+  },
+  "S06|oa_W1949835922": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Earth-system modelling paper uses 'cropland management' and 'nitrogen leaching', not 'cover crops'."
+  },
+  "S02|oa_W4406243583#p0": {
+    "bin": "Boundary-condition subpopulation ranked low",
+    "note": "Context moderators (school climate, parents) limit the effect; ranked 31, just outside the reranked block."
+  },
+  "T06|oa_W7105946956#p0": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Gmail MFA comparison phrased as attack taxonomy, not as 'MFA fails' or 'bypass'."
+  },
+  "S12|oa_W4416599732": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "In-situ volcanic CO2 seep study described with 'aragonite saturation' and 'benthic communities'."
+  },
+  "T04|oa_W7214152597": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Icelandic cohort framed as sex-specific video and gaming effects; bidirectional result appears late."
+  },
+  "S11|oa_W2123917202": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Symbiotic vs aposymbiotic coral experiment; the qualifying nuance uses lab terminology the queries lacked."
+  },
+  "S02|oa_W3015706035": {
+    "bin": "Boundary-condition subpopulation ranked low",
+    "note": "Low-resource township schools show mixed effects; a subpopulation boundary the queries did not name."
+  },
+  "E10|oa_W7242014417": {
+    "bin": "Qualifier read as support by the reranker",
+    "note": "Model predicts high multipliers but with stated conditions; reranker tagged it supports and pushed it to 22."
+  },
+  "E08|oa_W658587266": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "London congestion charge retail study uses 'retail sales index', not 'business benefits'."
+  },
+  "S01|oa_W4392593541": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "'Rangeland afforestation' vocabulary does not match 'boreal' or 'semi-arid monoculture' queries."
+  },
+  "E04|oa_W7222948449": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "France 35-hour week at constant pay; queries targeted 'four-day week' wording."
+  },
+  "H08|oa_W2142092324": {
+    "bin": "Boundary-condition subpopulation ranked low",
+    "note": "Effect holds only for older adults (65-79); age boundary not in the counter-queries."
+  },
+  "T11|oa_W7229409425#p0": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "Blog-style synthesis of 10 studies; null wellbeing findings sit below test-score results."
+  },
+  "T02|oa_W7135024014": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "Developer-experience mixed-methods study; defect and merge-time caveats are not in the abstract opening."
+  },
+  "T03|oa_W4315480381": {
+    "bin": "Qualifier read as support by the reranker",
+    "note": "Qualifies the 3-hour threshold (2-hour association, vulnerabilities); reranker tagged supports, ranked 22."
+  },
+  "E12|oa_W7133020713#p0": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Argues supply loss comes from demand-side market failure; phrased as 'rent decontrol' and 'market failure'."
+  },
+  "T06|oa_W7247798626": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Zero-trust session hijacking argument never says 'MFA bypass' or 'MFA fails'."
+  },
+  "T04|oa_W4242213110": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "Umbrella review of 25 reviews; directionality caveat buried in a long topical abstract."
+  },
+  "T05|oa_W4414116359#p0": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "Broad mixed-method overview; the problematic-use vs time distinction is not surfaced early."
+  },
+  "H08|oa_W2199557224": {
+    "bin": "Boundary-condition subpopulation ranked low",
+    "note": "Older-adult sample where the PA-depression link is moderated; age boundary not queried."
+  },
+  "E03|oa_W4391115824#p0": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Game-theoretic subsidy model uses 'network externality'; no cost-per-ton vocabulary."
+  },
+  "T06|oa_W7218056186": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "STRIDE threat model of SSO/MFA attack vectors; no 'account takeover' wording in queries' style."
+  },
+  "S04|oa_W2801095785#p0": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "FluxNet site study ('soil C stocks', 'intermediate crops') shows carbon loss despite cover crops."
+  },
+  "T03|oa_W4242213110": {
+    "bin": "Counter-evidence buried in broad reviews or mixed-result abstracts",
+    "note": "Same umbrella review as T04; relevant caveat buried, ranking driven by generic topical terms."
+  },
+  "H07|oa_W4392917938": {
+    "bin": "Vocabulary gap in first-stage retrieval",
+    "note": "Network meta-analysis of probiotic 'combinations'; queries said 'multi-strain' vs 'single-strain'."
+  }
+}

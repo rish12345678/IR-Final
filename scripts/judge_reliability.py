@@ -7,6 +7,7 @@ Output: data/llm_labels_noguide/<qid>.tsv, results/table_7_judge_agreement.{csv,
 results/table_8_judge_confusion.{csv,md}.
 """
 import argparse
+import random
 import sys
 from concurrent.futures import ThreadPoolExecutor
 
@@ -24,11 +25,15 @@ from cer.summaries.a2 import select_claims
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--workers", type=int, default=16)
+    ap.add_argument("--max-pairs", type=int, default=150, help="seeded sample size (contract overlap: 150 pairs)")
     args = ap.parse_args()
     claims = {c["id"]: c for c in claims_mod.load()}
     subset = set(select_claims(list(claims.values()), 15))
     corpus = {d["docid"]: d for d in load_corpus()}
     guided = {k: v for k, v in load_labels().items() if k[0] in subset}
+    keys = sorted(guided)
+    random.Random(4220).shuffle(keys)
+    guided = {k: guided[k] for k in sorted(keys[:args.max_pairs])}
     second = load_labels(NOGUIDE_DIR)
     todo = [k for k in guided if k not in second]
     print(f"{len(subset)} claims, {len(guided)} pairs, {len(todo)} to re-judge", flush=True)
