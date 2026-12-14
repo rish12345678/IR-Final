@@ -23,4 +23,4 @@ python -m cer.claims          # validate data/claims/claims.tsv
 python scripts/reproduce_all.py --offline
 ```
 
-Status: code complete for everything that does not need claims or corpus (indexes, query pipeline, reranker, pooling, metrics, tables, A2 tooling). Waiting on claims.tsv, corpus sources, and annotations. Corpus download is not implemented.
+Status: complete for the report. 49 claims, 7,285-passage OpenAlex corpus, 24 evaluated runs (BM25, dense, hybrid; stance reranker on BM25 claim, negation, all4). Relevance labels are LLM-judged (2,229 pairs, data/llm_labels); there is no human annotation. A2 was not run (LLM credits). `python scripts/reproduce_all.py --offline` regenerates every table from the committed cache in about 7 minutes.

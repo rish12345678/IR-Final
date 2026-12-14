@@ -52,9 +52,9 @@ def main() -> int:
              ("4-5. counter-queries and runs", ["run_all.py"]),
              ("6. qrels from LLM-judge labels", ["build_qrels.py"]),
              ("7-8. metrics, strata, significance, trap rate, tables", ["evaluate.py"]),
-             ("9. judge reliability (kappa)", ["judge_reliability.py"]),
-             ("10. A2 blind summaries and scoring", ["make_a2.py", "--system", "auto", "--score", "--analyze"]),
-             ("11. error analysis", ["error_analysis.py", "--system", "auto", "--render"])]
+             ("9. label reliability: judge vs reranker kappa", ["judge_agreement.py"]),
+             ("10. error analysis", ["error_analysis.py", "--system", "auto", "--render"])]
+    # A2 (make_a2.py) is not run: it was not completed for lack of LLM credits (see DECISIONS.md).
     for label, cmd in steps:
         print(label, flush=True)
         if sh(*cmd):
