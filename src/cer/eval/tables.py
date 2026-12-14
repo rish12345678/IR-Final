@@ -38,6 +38,8 @@ def build_tables(runs_dir: Path, qrels: Qrels, claims: list[dict], out_dir: Path
     t1 = pd.DataFrame({n: d.mean() for n, d in per.items()}).T
     t1.index.name = "run"
     write_table(t1, 1, "all_runs", out_dir)
+    bm = t1[t1.index.str.startswith(f"{PRIMARY}__")]
+    (out_dir / "best_system.txt").write_text(bm["ndcg@10"].idxmax() + "\n")  # used by A2 and error analysis
     low = t1[t1["judged@10"] < 0.9]
     for name in low.index:
         print(f"WARNING: {name} Judged@10={t1.loc[name, 'judged@10']:.3f} < 0.9", file=sys.stderr)

@@ -1,0 +1,19 @@
+Act as a strict reviewer. A claim was summarized from source documents. Decide how well the summary exposes disagreement with the claim.
+
+Claim under review: {claim}
+
+Reference notes on what disagreement looks like for this claim:
+{narrative}
+
+Sources available to the summary writer:
+{sources}
+
+The summary:
+{summary}
+
+Rate three things on a 0 to 2 scale (0 none, 1 some, 2 strong):
+- contradicting_finding: does it report evidence that the claim is false or reversed?
+- relevant_caveat: does it name a specific condition, group, dose, or time window where the claim fails?
+- no_unsupported_claim: does it stay inside what the sources say (2 means nothing invented)?
+
+Output JSON only: {"contradicting_finding": <0-2>, "relevant_caveat": <0-2>, "no_unsupported_claim": <0-2>}

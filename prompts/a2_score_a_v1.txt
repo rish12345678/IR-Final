@@ -1,0 +1,19 @@
+You are scoring a short research summary that was written to answer whether a claim is accurate. You do not know how the summary was produced.
+
+Claim: {claim}
+
+What would count as evidence against or limits on this claim:
+{narrative}
+
+Source documents the summary was allowed to use:
+{sources}
+
+Summary to score:
+{summary}
+
+Score each item 0, 1 or 2 (0 = absent, 1 = partly, 2 = clearly):
+- contradicting_finding: the summary surfaces a finding that contradicts the claim.
+- relevant_caveat: the summary surfaces a relevant caveat or boundary condition on the claim.
+- no_unsupported_claim: every statement in the summary is supported by the source documents (2 = fully supported, 0 = clear unsupported claims).
+
+Respond with JSON only: {"contradicting_finding": <0-2>, "relevant_caveat": <0-2>, "no_unsupported_claim": <0-2>}

@@ -6,13 +6,16 @@ analyze (joins scores to the key AFTER scoring).
 """
 from __future__ import annotations
 
+import json
 import random
+import re
 from collections import defaultdict
 
 import pandas as pd
 
 from cer import config
 from cer.eval.significance import paired_randomization
+from sklearn.metrics import cohen_kappa_score
 
 RUBRIC = ["contradicting_finding", "relevant_caveat", "no_unsupported_claim"]  # 0-2 each
 
@@ -61,7 +64,43 @@ def analyze(scores: pd.DataFrame, key: dict) -> dict:
     per_claim = scores.groupby(["qid", "system"])["total"].mean().unstack("system").dropna()
     systems = sorted(per_claim.columns)
     out = {"means": per_claim.mean().to_dict(), "n_claims": len(per_claim)}
+    for item in RUBRIC:  # per-rubric-item means by system
+        out[f"mean_{item}"] = scores.groupby("system")[item].mean().to_dict()
+    if {"scorer_a", "scorer_b"} <= set(scores["scorer"]):
+        out["scorer_agreement"] = scorer_agreement(scores)
     if len(systems) == 2:
         a, b = systems
         out["paired"] = {"a": a, "b": b, **paired_randomization(per_claim[a], per_claim[b])}
+    return out
+
+
+SCORERS = {"scorer_a": "a2_score_a_v1", "scorer_b": "a2_score_b_v1"}  # two independent LLM scorer prompts
+
+
+def score_prompt(scorer: str, claim: str, narrative: str, summary: str, sources: list[str]) -> str:
+    """Scorers see the claim, its narrative, the source docs and the summary, never the system name."""
+    template = (config.ROOT / "prompts" / f"{SCORERS[scorer]}.txt").read_text()
+    src = "\n\n".join(f"[{i}] {' '.join(t.split()[:150])}" for i, t in enumerate(sources, start=1))
+    return (template.replace("{claim}", claim).replace("{narrative}", narrative)
+            .replace("{sources}", src).replace("{summary}", summary))
+
+
+def parse_scores(output: str) -> dict | None:
+    try:
+        obj = json.loads(re.sub(r"^```(?:json)?|```$", "", output.strip(), flags=re.M).strip())
+        scores = {k: int(obj[k]) for k in RUBRIC}
+        return scores if all(0 <= v <= 2 for v in scores.values()) else None
+    except (ValueError, KeyError, TypeError):
+        return None
+
+
+def scorer_agreement(scores: pd.DataFrame) -> dict:
+    """Quadratic-weighted kappa between the two scorers over all (packet, rubric item) ratings."""
+    a = scores[scores.scorer == "scorer_a"].set_index("packet_id")[RUBRIC]
+    b = scores[scores.scorer == "scorer_b"].set_index("packet_id")[RUBRIC].reindex(a.index)
+    x, y = a.to_numpy().ravel(), b.to_numpy().ravel()
+    out = {"n_ratings": int(len(x)), "exact_agreement": float((x == y).mean()),
+           "kappa_quadratic": float(cohen_kappa_score(x, y, labels=[0, 1, 2], weights="quadratic"))}
+    for item in RUBRIC:
+        out[f"kappa_{item}"] = float(cohen_kappa_score(a[item], b[item], labels=[0, 1, 2], weights="quadratic"))
     return out
