@@ -37,24 +37,24 @@ def complete(text: str, *, model: str, prompt_version: str, temperature: float =
     from google.genai import types
 
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    output, last_err = None, None
-    for attempt in range(6):  # retry rate limits / transient errors / empty output; never cache failures
+    output, last_err, budget = None, None, max_tokens
+    for attempt in range(8):  # retry rate limits, transient errors, empty or truncated output; never cache failures
         try:
             resp = client.models.generate_content(
                 model=model, contents=text,
-                config=types.GenerateContentConfig(temperature=temperature, max_output_tokens=max_tokens),
+                config=types.GenerateContentConfig(temperature=temperature, max_output_tokens=budget),
             )
             finish = str(getattr(resp.candidates[0], "finish_reason", "")) if resp.candidates else ""
-            if "MAX_TOKENS" in finish:  # truncated output must never be cached
-                raise RuntimeError("output truncated (MAX_TOKENS): raise max_tokens in configs/llm.yaml")
+            if "MAX_TOKENS" in finish:  # hidden thinking used the budget: retry with double, never cache truncation
+                last_err = RuntimeError(f"output truncated (MAX_TOKENS) at {budget} tokens")
+                budget = min(budget * 2, 65536)
+                continue
             if resp.text:
                 output = resp.text
                 break
-            last_err = RuntimeError("empty response (raise max_tokens in configs/llm.yaml?)")
+            last_err = RuntimeError("empty response")
         except Exception as e:  # noqa: BLE001  (SDK raises several error types)
             last_err = e
-            if "truncated" in str(e):
-                break
         time.sleep(min(30, 2 ** attempt))
     if output is None:
         raise RuntimeError(f"LLM call failed after retries: {type(last_err).__name__}: {str(last_err)[:200]}")
