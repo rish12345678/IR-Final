@@ -12,3 +12,5 @@ One line per design choice not covered by AGENTS.md.
 - Run files get synthetic descending scores; only rank order is meaningful.
 - Single-style and all4 runs fuse every sub-query ranking with one RRF (k=60); all4 pools all 12 sub-queries.
 - GEMINI_MODEL in .env overrides configs/llm.yaml model; the cache key includes the model, and the cache records it, so runs stay reproducible.
+- LLM labels replace human annotation (user decision, 2026-12-13): data/llm_labels -> data/qrels/qrels.txt via build_qrels.py. Deviates from AGENTS.md rule 2 on purpose; the report states labels are LLM-judged. Kappa is replaced by a guided vs narrative-free judge agreement on 15 claims. A2 scoring uses two LLM scorer prompts. Error-analysis bins were assigned by the coding assistant reading the cases.
+- Stance reranking scope: all 7 query methods on BM25; only claim and all4 on dense and hybrid (cost). Judging pool: top 20 of every BM25 run, top 10 of dense/hybrid runs, plus top 15 of bm25 claim and all4 for B3.

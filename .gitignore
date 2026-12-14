@@ -12,6 +12,3 @@ indexes/
 *.faiss
 .env
 
-# LLM-judge prelabels must stay hidden from annotators until they finish (AGENTS.md rule 2)
-data/prelabels/
-cache/llm/judge_v1/
