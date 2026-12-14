@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Banning smartphones in schools improves students' academic performance.\n\nDocument:\nDoes pollution drive achievement? the effect of traffic pollution on academic performance. We examine the effect of school traffic pollution on student outcomes by leveraging variation in wind patterns for schools the same distance from major highways. We compare within-student achievement for students transitioning between schools near highways, where one school has had greater levels of pollution because it is downwind of a highway. Students who move from an elementary/middle school that feeds into a \u201cdownwind\u201d middle/high school in the same zip code experience decreases in test scores, more behavioral incidents, and more absences, relative to when they transition to an upwind school. Even within zip codes, microclimates can contribute to inequality.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"irrelevant\", \"score\": 0.0, \"rationale\": \"The document examines the effects of traffic pollution on student academic performance and makes no mention of smartphones or smartphone bans.\"}"
+}

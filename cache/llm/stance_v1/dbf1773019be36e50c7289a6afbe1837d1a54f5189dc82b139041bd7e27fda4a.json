@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.0,
+  "prompt_version": "stance_v1",
+  "input": "Claim: Municipal minimum wage increases consistently cause substantial reductions in low-skilled retail and food-service employment.\n\nDocument:\nProduct Market Evidence on the Employment Effects of the Minimum Wage. We infer the employment response to a minimum wage change by calibrating a model of employment for the restaurant industry. Whereas perfect competition implies that employment falls and prices rise after a minimum wage increase, the monopsony model potentially implies the opposite. We show that estimated price responses are consistent with the competitive model. We place fairly tight bounds on the employment response, with the most plausible parameter values suggesting that a 10% increase in the minimum wage lowers low\u2010skill employment by 2%\u20134% and total restaurant employment by 1%\u20133%.\n\nDecide whether the document pushes back on or limits the claim. Classify as one of: contradicts, qualifies, supports, irrelevant. Documents that hedge but ultimately agree are \"supports\". Respond with JSON only:\n{\"stance\": \"contradicts|qualifies|supports|irrelevant\", \"score\": <0-1, higher = stronger pushback>, \"rationale\": \"<one sentence>\"}\n",
+  "output": "{\"stance\": \"supports\", \"score\": 0.1, \"rationale\": \"The document supports the claim by finding that minimum wage increases reduce low-skill restaurant employment by 2%\u20134% per 10% wage hike, without pushing back on the broader premise.\"}"
+}
