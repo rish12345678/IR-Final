@@ -12,3 +12,7 @@ indexes/
 *.faiss
 .env
 
+
+# Presentation and report are kept local, not committed
+slides/
+report/
